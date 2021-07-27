@@ -1,23 +1,20 @@
 ---
-name: 에스파 챗봇
+name: Estsecurity 솔루션
 tools: [HTML, CSS, JavaScript, Jquery]
-image: https://lsung506.github.io/lsung.github.io/img/naevis.png
-description: SMTOWN
+image: https://lsung506.github.io/lsung.github.io/img/estsecurity2.png
+description: Estsecurity 솔루션
 ---
 
-# 에스파 챗봇
+# Estsecurity 솔루션
 
-제작 기간 : 2021.05.03 ~ 2021.05.07<br/>
+제작 기간 : 2018.10.01 ~ 2018.10.22
 <ul class="postUl">
     <li>- HTML / CSS / JavaScript / Jquery</li>
-    <li>- 터치 슬라이드 메뉴 제작(네이버 모바일 메뉴형식)</li> 
-    <li>- APP에 들어가는 WEB VIEW</li>
-    <li>- CSS3 활용 로딩바 구현</li>
+    <li>- 반응형 웹</li>
+    <li>- scrollTop / Animation</li>  
+    <li>- 기업/고객 페이지를 둘로 나눠 제품 판매에 기여</li>
 </ul>
 
-![preview](https://lsung506.github.io/lsung.github.io/img/naevis.png)
+![preview](https://lsung506.github.io/lsung.github.io/img/estsecurity2.jpg)
 
 
-<p class="text-center">
-{% include elements/button.html link="https://navis-chatbot-ultc.du.r.appspot.com/chat/" text="Learn More" %}
-</p>
