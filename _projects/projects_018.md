@@ -1,19 +1,18 @@
 ---
-name: Estsoft 모바일
-tools: [HTML, CSS, JavaScript, Jquery]
-image: https://lsung506.github.io/lsung.github.io/img/estsoft.png
-description: Estsoft 모바일
+name: Estsecurity
+tools: [HTML, CSS, JavaScript, Jquery, node.js]
+image: https://lsung506.github.io/lsung.github.io/img/estsecurity1.png
+description: Estsecurity
 ---
 
-# Estsoft 모바일
+# Estsecurity
 
-제작 기간 : 2017.12.20 ~ 2018.01.01<br/>
+제작 기간 : 2016.12.01 ~ 2016.12.30
 <ul class="postUl">
-    <li>- HTML / CSS / JavaScript / Jquery</li>
-    <li>- scrollTop / Animation</li> 
+    <li>- HTML / CSS / JavaScript / Jquery / node.js</li>
+    <li>- 반응형 웹</li>
+    <li>- 사이트 리뉴얼</li>
+    <li>- scrollTop / Animation / slide</li>  
 </ul>
 
-
-![preview](https://lsung506.github.io/lsung.github.io/img/estsoft.jpg)
-
-
+![preview](https://lsung506.github.io/lsung.github.io/img/estsecurity1.jpg)
