@@ -7,9 +7,14 @@ description: CABAL2 EVENT PAGE
 
 # CABAL2 찬란한 유산
 
-제작 기간 : 2015.12.10 ~ 2015.12.15<br/>
-내 용 : CABAL2 찬란한 유산, HTML/CSS/JavaScript/Jquery <br/>
-제작 기여도 : 100%
+제작 기간 : 2015.12.10 ~ 2015.12.15
+<ul class="postUl">
+    <li>HTML/CSS/JavaScript/Jquery</li>
+    <li>대규모 업데이트 이벤트 페이지로 매출증가 기여</li>
+    <li>scrollTop / Animation </li>
+    <li>동영상/이미지 팝업 제작</li>
+    <li>동영상/이미지 갤러리 제작</li>
+</ul>
 
 ![preview](https://lsung506.github.io/lsung.github.io/img/game6.jpg)
 

@@ -7,8 +7,11 @@ description: CABAL2 EVENT PAGE
 
 # CABAL2 3주년 이벤트 페이지
 
-제작 기간 : 2015.11.16 ~ 2015.11.18<br/>
-내 용 : CABAL2 3주년 이벤트 페이지, HTML/CSS/JavaScript/Jquery <br/>
-제작 기여도 : 100%
+제작 기간 : 2015.11.16 ~ 2015.11.18
+<ul class="postUl">
+    <li>HTML/CSS/JavaScript/Jquery</li>
+    <li>scrollTop / Animation </li>
+    <li>신규유저 유입 / 매출증가 기여</li>
+</ul>
 
 ![preview](https://lsung506.github.io/lsung.github.io/img/game4.jpg)
