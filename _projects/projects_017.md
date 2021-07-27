@@ -1,19 +1,14 @@
 ---
-name: midas 과제
+name: CABAL 플래티넘 구매 이벤트페이지
 tools: [HTML, CSS, JavaScript, Jquery]
-image: https://lsung506.github.io/lsung.github.io/img/midas.png
-description: SMTOWN
+image: https://lsung506.github.io/lsung.github.io/img/game1.png
+description: CABAL EVENT PAGE
 ---
 
-# SMTOWN
+# CABAL 플래티넘 구매 이벤트페이지
 
-제작 기간 : 2021.06.20 ~ 2021.06.24<br/>
-내 용 : HTML/CSS/JavaScript/Jquery/wordpress <br/>
+제작 기간 : 2015.08.20 ~ 2015.08.21<br/>
+내 용 : CABAL 플래티넘 구매 이벤트 페이지, HTML/CSS/JavaScript/Jquery <br/>
 제작 기여도 : 100%
 
-![preview](https://lsung506.github.io/lsung.github.io/img/midas.png)
-
-
-<p class="text-center">
-{% include elements/button.html link="https://lsung506.github.io/lsung.github.io/html/midas/index.html" text="Learn More" %}
-</p>
+![preview](https://lsung506.github.io/lsung.github.io/img/game1.jpg)

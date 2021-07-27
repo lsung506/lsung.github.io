@@ -1,19 +1,16 @@
 ---
-name: BeyondLive
+name: Estsoft 모바일
 tools: [HTML, CSS, JavaScript, Jquery]
-image: https://lsung506.github.io/lsung.github.io/img/beyondlive.png
-description: BeyondLive
+image: https://lsung506.github.io/lsung.github.io/img/estsoft.png
+description: Estsoft 모바일
 ---
 
-# BeyondLive
+# Estsoft 모바일
 
-제작 기간 : 2020.04.09 ~ 2020.04.11<br/>
-내 용 : BeyondLive, HTML/CSS/JavaScript/Jquery <br/>
+제작 기간 : 2017.12.20 ~ 2018.01.01<br/>
+내 용 : Estsoft 모바일, HTML/CSS/JavaScript/Jquery 사용
 제작 기여도 : 100%
 
-![preview](https://lsung506.github.io/lsung.github.io/img/beyondlive.jpg)
+![preview](https://lsung506.github.io/lsung.github.io/img/estsoft.jpg)
 
 
-<p class="text-center">
-{% include elements/button.html link="http://beyondlive.smtown.com/ko/index.html" text="Learn More" %}
-</p>
