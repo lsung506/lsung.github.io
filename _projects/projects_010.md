@@ -9,10 +9,10 @@ description: TeamUp
 
 제작 기간 : 2017.03.01 ~ 2017.06.30
 <ul class="postUl">
-    <li>HTML/CSS/JavaScript/Jquery</li>
-    <li>반응형 웹</li>
-    <li>scrollTop / Animation</li>
-    <li>select/check box 커스텀</li>
+    <li>- HTML / CSS / JavaScript / Jquery</li>
+    <li>- 반응형 웹</li>
+    <li>- scrollTop / Animation</li>
+    <li>- select / check box / scrollbar 커스텀</li>
 </ul>
 
 ![preview](https://lsung506.github.io/lsung.github.io/img/teamup1.jpg)

@@ -9,9 +9,9 @@ description: CABAL2 EVENT PAGE
 
 제작 기간 : 2015.11.16 ~ 2015.11.18
 <ul class="postUl">
-    <li>HTML/CSS/JavaScript/Jquery</li>
-    <li>scrollTop / Animation </li>
-    <li>신규유저 유입 / 매출증가 기여</li>
+    <li>- HTML / CSS / JavaScript / Jquery</li>
+    <li>- scrollTop / Animation </li>
+    <li>- 신규유저 유입 / 매출증가 기여</li>
 </ul>
 
 ![preview](https://lsung506.github.io/lsung.github.io/img/game4.jpg)

@@ -9,10 +9,10 @@ description: Exponentialinvest
 
 제작 기간 : 2017.02.01 ~ 2017.02.28
 <ul class="postUl">
-    <li>HTML/CSS/JavaScript/Jquery/wordpress</li>
-    <li>신규 사이트 구축 / 개발자 없이 진행</li>
-    <li>반응형 웹</li>
-    <li>scrollTop / Animation / slide</li>
+    <li>- HTML / CSS / JavaScript / Jquery / wordpress</li>
+    <li>- 신규 사이트 구축 / 개발자 없이 진행</li>
+    <li>- 반응형 웹</li>
+    <li>- scrollTop / Animation / slide</li>
 </ul>
 
 

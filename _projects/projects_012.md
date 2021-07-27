@@ -7,9 +7,14 @@ description: TeamUp Cloud
 
 # TeamUp Cloud
 
-제작 기간 : 2017.03.01 ~ 2017.06.30<br/>
-내 용 : TeamUp Cloud, HTML/CSS/JavaScript/Jquery 사용, ID : limsungmin2000@nate.com / PW : 테스트1231<br/>
-제작 기여도 : 100%
+제작 기간 : 2017.03.01 ~ 2017.06.30
+<ul class="postUl">
+    <li>- ID : limsungmin2000@nate.com / PW : 테스트1231</li>
+    <li>- HTML / CSS / JavaScript / Jquery</li>
+    <li>- 반응형 웹</li>
+    <li>- 구글차트 구현</li>    
+    <li>- select / check box / scrollbar 커스텀</li>
+</ul>
 
 ![preview](https://lsung506.github.io/lsung.github.io/img/teamup3.jpg)
 

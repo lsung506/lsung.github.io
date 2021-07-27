@@ -9,11 +9,11 @@ description: CABAL2 EVENT PAGE
 
 제작 기간 : 2015.12.10 ~ 2015.12.15
 <ul class="postUl">
-    <li>HTML/CSS/JavaScript/Jquery</li>
-    <li>대규모 업데이트 이벤트 페이지로 매출증가 기여</li>
-    <li>scrollTop / Animation </li>
-    <li>동영상/이미지 팝업 제작</li>
-    <li>동영상/이미지 갤러리 제작</li>
+    <li>- HTML / CSS / JavaScript / Jquery</li>
+    <li>- 대규모 업데이트 이벤트 페이지로 매출증가 기여</li>
+    <li>- scrollTop / Animation </li>
+    <li>- 동영상/이미지 팝업 제작</li>
+    <li>- 동영상/이미지 갤러리 제작</li>
 </ul>
 
 ![preview](https://lsung506.github.io/lsung.github.io/img/game6.jpg)

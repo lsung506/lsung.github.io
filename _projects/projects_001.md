@@ -5,11 +5,11 @@ image: https://lsung506.github.io/lsung.github.io/img/midas.png
 description: SMTOWN
 ---
 
-# SMTOWN
+# midas 과제
 
 제작 기간 : 2021.06.20 ~ 2021.06.24<br/>
 <ul class="postUl">
-    <li>- HTML/CSS/JavaScript/Jquery</li>
+    <li>- HTML / CSS / JavaScript / Jquery</li>
     <li>- 반응형 웹</li>
     <li>- Animation</li>
 </ul>

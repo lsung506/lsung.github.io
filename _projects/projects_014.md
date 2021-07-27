@@ -7,9 +7,13 @@ description: BeyondLive
 
 # BeyondLive
 
-제작 기간 : 2020.04.09 ~ 2020.04.11<br/>
-내 용 : BeyondLive, HTML/CSS/JavaScript/Jquery <br/>
-제작 기여도 : 100%
+제작 기간 : 2020.04.09 ~ 2020.04.11
+<ul class="postUl">
+    <li>- HTML / CSS / JavaScript / Jquery</li>
+    <li>- 반응형 웹</li>
+    <li>- 동영상/이미지 갤러리</li>
+    <li>- 굿즈 판매 증가에 기여</li>
+</ul>
 
 ![preview](https://lsung506.github.io/lsung.github.io/img/beyondlive.jpg)
 

@@ -7,9 +7,13 @@ description: Estsecurity 솔루션
 
 # Estsecurity 솔루션
 
-제작 기간 : 2018.10.01 ~ 2018.10.22<br/>
-내 용 : Estsecurity 솔루션, HTML/CSS/JavaScript/Jquery 사용
-제작 기여도 : 100%
+제작 기간 : 2018.10.01 ~ 2018.10.22
+<ul class="postUl">
+    <li>- HTML / CSS / JavaScript / Jquery</li>
+    <li>- 반응형 웹</li>
+    <li>- scrollTop / Animation</li>  
+    <li>- 기업/고객 페이지를 둘로 나눠 제품 판매에 기여</li>
+</ul>
 
 ![preview](https://lsung506.github.io/lsung.github.io/img/estsecurity2.jpg)
 
