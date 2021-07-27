@@ -1,24 +1,17 @@
 ---
-name: TeamUp Cloud
+name: CABAL2 3주년 이벤트 페이지
 tools: [HTML, CSS, JavaScript, Jquery]
-image: https://lsung506.github.io/lsung.github.io/img/teamup3.png
-description: TeamUp Cloud
+image: https://lsung506.github.io/lsung.github.io/img/game4.png
+description: CABAL2 EVENT PAGE
 ---
 
-# TeamUp Cloud
+# CABAL2 3주년 이벤트 페이지
 
-제작 기간 : 2017.03.01 ~ 2017.06.30
+제작 기간 : 2015.11.16 ~ 2015.11.18
 <ul class="postUl">
-    <li>- ID : limsungmin2000@nate.com / PW : 테스트1231</li>
     <li>- HTML / CSS / JavaScript / Jquery</li>
-    <li>- 반응형 웹</li>
-    <li>- 구글차트 구현</li>    
-    <li>- select / check box / scrollbar 커스텀</li>
+    <li>- scrollTop / Animation </li>
+    <li>- 신규유저 유입 / 매출증가 기여</li>
 </ul>
 
-![preview](https://lsung506.github.io/lsung.github.io/img/teamup3.jpg)
-
-<p class="text-center">
-{% include elements/button.html link="https://cloud.tmup.com/my/17139" text="Learn More" %}
-</p>
-
+![preview](https://lsung506.github.io/lsung.github.io/img/game4.jpg)
