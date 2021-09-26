@@ -9,6 +9,7 @@ description: Estsecurity
 
 제작 기간 : 2016.12.01 ~ 2016.12.30
 <ul class="postUl">
+    <li>- 기여도(100%)</li>
     <li>- HTML / CSS / JavaScript / Jquery / node.js</li>
     <li>- 반응형 웹</li>
     <li>- 사이트 리뉴얼</li>

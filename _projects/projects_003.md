@@ -9,6 +9,7 @@ description: TeamUp WebFeed
 
 제작 기간 : 2017.03.01 ~ 2017.06.30
 <ul class="postUl">
+    <li>- 기여도(100%)</li>
     <li>- ID : limsungmin2000@nate.com / PW : 테스트1231</li>
     <li>- HTML / CSS / JavaScript / Jquery</li>
     <li>- 채팅폼 제작</li>    

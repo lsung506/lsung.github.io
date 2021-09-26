@@ -9,6 +9,7 @@ description: CABAL EVENT PAGE
 
 제작 기간 : 2015.08.20 ~ 2015.08.21
 <ul class="postUl">
+    <li>- 기여도(100%)</li>
     <li>- HTML / CSS / JavaScript / Jquery</li>
     <li>- scrollTop / Animation</li>
 </ul>

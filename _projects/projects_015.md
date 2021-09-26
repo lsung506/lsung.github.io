@@ -9,6 +9,7 @@ description: SMTOWN
 
 제작 기간 : 2021.05.03 ~ 2021.05.07<br/>
 <ul class="postUl">
+    <li>- 기여도(100%)</li>
     <li>- HTML / CSS / JavaScript / Jquery</li>
     <li>- 터치 슬라이드 메뉴 제작(네이버 모바일 메뉴형식)</li> 
     <li>- APP에 들어가는 WEB VIEW</li>

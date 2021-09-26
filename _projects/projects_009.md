@@ -9,6 +9,7 @@ description: CABAL2 EVENT PAGE
 
 제작 기간 : 2015.12.10 ~ 2015.12.15
 <ul class="postUl">
+    <li>- 기여도(100%)</li>
     <li>- HTML / CSS / JavaScript / Jquery</li>
     <li>- 대규모 업데이트 이벤트 페이지로 매출증가 기여</li>
     <li>- scrollTop / Animation </li>

@@ -9,6 +9,7 @@ description: Estsecurity 솔루션
 
 제작 기간 : 2018.10.01 ~ 2018.10.22
 <ul class="postUl">
+    <li>- 기여도(100%)</li>
     <li>- HTML / CSS / JavaScript / Jquery</li>
     <li>- 반응형 웹</li>
     <li>- scrollTop / Animation</li>  

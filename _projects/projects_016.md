@@ -9,6 +9,7 @@ description: SMTOWN
 
 제작 기간 : 2019.09.09 ~ 2020.03.02<br/>
 <ul class="postUl">
+    <li>- 기여도(100%)</li>
     <li>- HTML / CSS / JavaScript / Jquery</li>
     <li>- 반응형 웹</li>
     <li>- APP에 들어가는 WEB VIEW 제작</li>

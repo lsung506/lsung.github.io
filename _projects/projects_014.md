@@ -9,6 +9,7 @@ description: BeyondLive
 
 제작 기간 : 2020.04.09 ~ 2020.04.11
 <ul class="postUl">
+    <li>- 기여도(100%)</li>
     <li>- HTML / CSS / JavaScript / Jquery</li>
     <li>- 반응형 웹</li>
     <li>- 동영상/이미지 갤러리</li>
