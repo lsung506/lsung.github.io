@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <title>IBK 캐피탈</title>
+    <meta http-equiv="Content-Type" content="text/html;charset=UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="user-scalable=no, initial-scale=1.0, minimum-scale=1.0, width=device-width"/>
+    <meta content="yes" name="apple-mobile-web-app-capable" />
+    <meta content="telephone=no" name="format-detection" />
+
+    
+    <link type="text/css" href="https://www.ibkc.co.kr/com/res/css/jquery-ui.css" rel="stylesheet"/>
+    <link type="text/css" href="https://www.ibkc.co.kr/com/res/css/jquery-confirm.css" rel="stylesheet"/>
+    <link rel="stylesheet" type="text/css" href="https://www.ibkc.co.kr/hom/res/css/reset.css"/>
+    <link rel="stylesheet" type="text/css" href="https://www.ibkc.co.kr/hom/res/css/contents.css"/>
+
+    <!--main css-->
+    <link rel="stylesheet" type="text/css" href="./css/common.css"/>
+
+    <style>
+      body > div:first-child,
+      body > div:first-child > div:first-child {
+        height: 100%;
+      }
+    </style>
+
+    <script type="text/javascript">
+      var CommonVar = new Object();
+      CommonVar.serverId = "HOM0101"; //접속 서버.
+      CommonVar.runningMode = "PRODUCT"; // 런타임환경정보 (LOCAL, DEVELOPE, TEST, PRODUCT)
+    </script>
+
+    <script type="text/javascript" src="https://www.ibkc.co.kr/system/util/lib/jquery/jquery-2.1.3/jquery-2.1.3.min.js"></script>
+    <script type="text/javascript" src="https://www.ibkc.co.kr/com/res/js/msg.const.js"></script>
+    <script type="text/javascript" src="https://www.ibkc.co.kr/com/res/js/com.util.js"></script>
+    <script type="text/javascript" src="https://www.ibkc.co.kr/com/res/js/jquery-confirm.js"></script>
+    <script type="text/javascript" src="https://www.ibkc.co.kr/com/res/js/clipreport.util.js"></script>
+    <script type="text/javascript" src="https://www.ibkc.co.kr/system/custom/crypto/aes.js"></script>
+    <script type="text/javascript" src="https://www.ibkc.co.kr/system/util/lib/jquery/jquery-ui-1.10.3/jquery-ui-1.10.3.min.js"></script>
+    <script type="text/javascript" src="https://www.ibkc.co.kr/hom/res/js/jquery.bxslider.min.js"></script>
+    
+    <!--main js-->
+    <script type="text/javascript" src="./js/common.js"></script>
+
+    <script>
+      document.title = "IBK 캐피탈";
+
+      //2019-10-25
+      //웹접근석 대응
+      function keyDown(e) {
+        if (event.keyCode == 13) {
+          console.log("ddd");
+
+          $(".gnb div ul li ul").each(function (idx) {
+            var row = $(this).val();
+            var curObj = $(this);
+            if (
+              curObj.attr("style") != undefined &&
+              curObj.css("display") == "block"
+            ) {
+              console.log($(this).children().children()[0].text);
+              console.log(idx);
+            }
+          });
+        } else if (event.keyCode == 9) {
+          console.log("ddd");
+        }
+      }
+    </script>
+  </head>
+
+  <body class="main">
+    <header>
+      <div>
+        <div class="headerTop">
+          <div>
+            <a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKMAIN000" title="IBK기업은행 금융그룹 IBK 캐피탈">
+              <h1>IMK기업은행</h1>
+            </a>
+            <div class="headerLink">
+              <div class="btn">
+                <a id="loginBtn" href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKLOGN001">로그인/아이디등록</a>
+                <a id="logoutBtn" href="https://www.ibkc.co.kr/ib20/act/PCKLOGN001A003" style="display: none">로그아웃</a>
+                <a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKCERT001">인증센터</a>
+              </div>
+              <div>
+                <a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKSMAP001">사이트맵</a>
+                <a target="_blank" href="https://www.ibkc.co.kr/ib20/mnu/MNUPCEMAIN000" title="새창 열기">English</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="nav" onkeydown="keyDown(this)">
+          <span class="bg"></span>
+          <ul>
+            <li class="depth1">
+              <a href="#n">상품별 소개</a>
+              <div class="depth2">
+                <div>
+                  <strong><a href="#n">상품별 소개</a></strong>
+                  <ul>
+                    <li><a href="#n">기업금융</a></li>
+                    <li><a href="#n">신기술투자</a></li>
+                    <li><a href="#n">메자닌투자</a></li>
+                    <li><a href="#n">PEF</a></li>
+                    <li><a href="#n">할부금융</a></li>
+                    <li><a href="#n">리스금융</a></li>
+                    <li><a href="#n">스타론</a></li>
+                    <li><a href="#n">메디컬론</a></li>
+                    <li><a href="#n">직장인신용대출</a></li>
+                    <li><a href="#n">비대면팩토링</a></li>
+                    <li><a href="#n">부동산담보대출</a></li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+            
+            <li class="depth1">
+              <a href="#n">기업금융</a>
+              <div class="depth2">
+                <div>
+                  <strong><a href="#n">기업금융</a></strong>
+                  <ul>
+                    <li><a href="#n">기업금융</a></li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+            
+            <li class="depth1">
+              <a href="#n">투자금융</a>
+              <div class="depth2">
+                <div>
+                  <strong><a href="#n">투자금융</a></strong>
+                  <ul>
+                    <li><a href="#n">신기술투자</a></li>
+                    <li><a href="#n">메자닌투자</a></li>
+                    <li><a href="#n">PEF</a></li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+            
+            <li class="depth1">
+              <a href="#n">비대면 팩토링</a>
+              <div class="depth2">
+                <div>
+                  <strong><a href="#n">비대면 팩토링</a></strong>
+                  <ul>
+                    <li><a href="#n">전자어음매입(할인)신청</a></li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+            
+            <li class="depth1">
+              <a href="#n">스탁론신청</a>
+              <div class="depth2">
+                <div>
+                  <strong><a href="#n">스탁론신청</a></strong>
+                  <ul>
+                    <li><a href="#n">신규대출신청</a></li>
+                    <li><a href="#n">추가대출신청</a></li>
+                    <li><a href="#n">스탁론 서비스</a></li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+            
+            <li class="depth1">
+              <a href="#n">직장인신용대출</a>
+              <div class="depth2">
+                <div>
+                  <strong><a href="#n">직장인신용대출</a></strong>
+                  <ul>
+                    <li><a href="#n">test</a></li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+            
+            <li class="depth1">
+              <a href="#n">온라인창구</a>
+              <div class="depth2">
+                <div>
+                  <strong><a href="#n">온라인창구</a></strong>
+                  <ul>
+                    <li><a href="#n">스탁론 서비스</a></li>
+                    <li><a href="#n">조회서비스</a></li>
+                    <li><a href="#n">변경서비스</a></li>
+                    <li><a href="#n">발급서비스</a></li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+            
+            <li class="depth1">
+              <a href="#n">부가서비스</a>
+              <div class="depth2">
+                <div>
+                  <strong><a href="#n">부가서비스</a></strong>
+                  <ul>
+                    <li><a href="#n">대출진행현황조회</a></li>
+                    <li><a href="#n">온라인약정</a></li>
+                    <li><a href="#n">금융계산기</a></li>
+                    <li><a href="#n">추가서류제출</a></li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+            
+            <li class="depth1">
+              <a href="#n">고객센터</a>
+              <div class="depth2">
+                <div>
+                  <strong><a href="#n">고객센터</a></strong>
+                  <ul>
+                    <li><a href="#n">금융소비자정보포털</a></li>
+                    <li><a href="#n">개인정보이용.제공.동의</a></li>
+                    <li><a href="#n">대출계약철회신청</a></li>
+                    <li><a href="#n">위법계약해지신청</a></li>
+                    <li><a href="#n">소멸시효완성 채무조회</a></li>
+                    <li><a href="#n">매각정보조회</a></li>
+                    <li><a href="#n">보안프로그램 설치안내</a></li>
+                    <li><a href="#n">공지사항</a></li>
+                    <li><a href="#n">이벤트</a></li>
+                    <li><a href="#n">FAQ</a></li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+            
+            <li class="depth1">
+              <a href="#n">회사소개</a>
+              <div class="depth2">
+                <div>
+                  <strong><a href="#n">회사소개</a></strong>
+                  <ul>
+                    <li><a href="#n">회사개요</a></li>
+                    <li><a href="#n">CEO인사말</a></li>
+                    <li><a href="#n">주요연혁</a></li>
+                    <li><a href="#n">조직도</a></li>
+                    <li><a href="#n">사회책임경영</a></li>
+                    <li><a href="#n">IBK윤리헌장</a></li>
+                    <li><a href="#n">그룹사소개</a></li>
+                    <li><a href="#n">영업점안내</a></li>
+                    <li><a href="#n">경영정보</a></li>
+                    <li><a href="#n">홍보센터</a></li>
+                    <li><a href="#n">채용정보</a></li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+            <li class="hamNav">
+              <a href="#n">메뉴</a>
+            </li>
+          </ul>
+
+          <div class="allMenu" tabindex="0">
+            <div>
+              <ul>
+                <li>
+                  <div>
+                    <p><b>금융상품</b></p>
+                    <ul>
+                      <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKPROD020">기업금융</a></li>
+                      <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKPROD030">중소기업대출</a></li>  
+                      <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKPROD040">리스금융</a></li>  
+                      <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKPROD050">할부금융</a></li>  
+                      <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKPROD100">직장인신용대출</a></li>  
+                      <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKPROD060">부동산담보대출</a></li>  
+                      <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKPROD001">스탁론</a></li>  
+                      <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKPROD070">메디칼론</a></li>  
+                      <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKPROD080">신기술투자</a></li>  
+                      <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKPROD090">PEF</a></li>  
+                      <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKPROD110">비대면팩토링</a></li>
+                    </ul>
+                  </div>
+                </li>
+  
+                <li>
+                  <div>
+                    <p><b>직장인신용대출</b></p>
+                    <ul>
+                      <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKIDCL001">신규대출신청</a></li>
+                    </ul>
+                  </div>
+                </li>
+  
+                <li>
+                  <div>
+                    <p><b>할부금융신청</b></p>
+                    <ul>
+                      <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKINST001">할부금융신청</a></li>
+                    </ul>
+                  </div>
+                </li>
+  
+                <li>
+                  <div>
+                    <p><b>메디칼론신청</b></p>
+                    <ul>
+                      <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKMEDI001">메디칼론신청</a></li>
+                    </ul>
+                  </div>
+                </li>
+  
+                <li>
+                  <div>
+                    <p><b>스탁론신청</b></p>
+                    <ul>
+                      <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKSTOC001">신규대출신청</a></li>  
+                      <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKSTOC002">추가대출신청</a></li>  
+                      <li>
+                        <a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKONLI031">스탁론서비스</a>  
+                        <ul>
+                          <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKONLI032">중도상환신청</a></li>  
+                          <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKONLI033">이자출금신청</a></li>  
+                          <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKONLI034">만기연장신청</a></li>  
+                          <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKONLI035">자동연장신청</a></li>
+                        </ul>
+                      </li>
+                    </ul>
+                  </div>
+                </li>
+  
+                <li>
+                  <div>
+                    <p><b>비대면팩토링</b></p>
+                    <ul>
+                      <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKFACT002">전자어음매입(할인)신청</a></li>
+                    </ul>
+                  </div>
+                </li>
+  
+                <li>
+                  <div>
+                    <p><b>온라인창구</b></p>
+                    <ul>
+                      <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKONLI003">스탁론서비스</a>
+                        <ul>
+                          <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKONLI020">중도상환신청</a></li>
+                          <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKONLI022">이자출금신청</a></li>
+                          <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKONLI024">만기연장신청</a></li>
+                          <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKONLI028">자동연장신청</a></li>
+                        </ul>
+                      </li>
+  
+                      <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKONLI001">조회서비스</a>
+                        <ul>
+                          <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKONLI005">전체대출내역조회</a></li>
+                          <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKONLI006">거래내역조회</a></li>
+                          <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKONLI007">납입예정금액조회</a></li>
+                          <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKONLI008">상환스케줄조회</a></li>
+                          <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKONLI009">중도상환금액조회</a></li>
+                        </ul>
+                      </li>
+  
+                      <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKONLI002">변경서비스</a>
+  
+                        <ul>
+                          <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKONLI013">중도상환처리</a></li>
+                          <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKONLI015">납입일변경신청</a></li>
+                          <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKONLI016">CMS계좌변경신청</a></li>
+                          <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKONLI018">해지신청</a></li>
+                          <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKONLI017">고객정보 변경</a></li>
+                          <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKONLI060">전자어음 환매신청</a></li>
+                        </ul>
+                      </li>
+  
+                      <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKONLI004">발급서비스</a>
+  
+                        <ul>
+                          <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKONLI052">금융거래확인서</a></li>  
+                          <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKONLI042">부채증명서</a></li>  
+                          <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKONLI043">미대출증명서</a></li>  
+                          <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKONLI044">미연체확인서</a></li>  
+                          <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKONLI045">거래내역서</a></li>  
+                          <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKONLI046">입금내역확인서</a></li>  
+                          <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKONLI047">상환확인서</a></li>  
+                          <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKONLI048">완제확인서</a></li>  
+                          <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKONLI049">이자계산서</a></li>  
+                          <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKONLI050">이자납입영수증</a></li>  
+                          <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKONLI051">영수증발급</a></li>  
+                          <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKONLI054">이자계산서(어음할인)</a></li>
+                        </ul>
+                      </li>
+                    </ul>
+                  </div>
+                </li>
+  
+                <li>
+                  <div>
+                    <p><b>부가서비스</b></p>
+                    <ul>
+                      <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKPLUS001">대출진행현황조회</a></li>
+                      <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKMEDI009">온라인약정</a></li>
+                      <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKPLUS013">금융계산기</a></li>  
+                      <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKPLUS014">추가서류제출</a></li>
+                    </ul>
+                  </div>
+                </li>
+  
+                <li>
+                  <div>
+                    <p><b>고객센터</b></p>
+                    <ul>
+                      <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKCUST060">금융소비자정보포털</a></li>  
+                      <li>
+                        <a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKCUST100">개인정보 이용·제공·동의</a>  
+                        <ul>
+                          <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKCUST002">개인정보열람 청구</a></li>  
+                          <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKCUST001">개인신용정보 이용동의 철회</a></li>  
+                          <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKCUST003">본인정보 이용제공 조회신청</a></li>  
+                          <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKCUST004">개인신용정보 이용제공현황 조회신청</a></li>
+                        </ul>
+                      </li>
+  
+                      <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKCUST047">대출계약철회신청</a></li>  
+                      <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKCUST046">위법계약해지신청</a></li>  
+                      <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKCUST067">자료열람청구</a></li>  
+                      <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKCUST009">소멸시효완성 채무조회</a></li>  
+                      <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKCUST008">매각정보조회</a></li>  
+                      <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKCUST010">보안프로그램 설치안내</a></li>  
+                      <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKCUST011">공지사항</a></li>  
+                      <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKCUST044">이벤트</a></li>  
+                      <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKCUST012">FAQ</a></li>
+                    </ul>
+                  </div>
+                </li>
+  
+                <li>
+                  <div>
+                    <p><b>회사소개</b></p>
+                    <ul>
+                      <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKCOMP001">회사개요</a></li>  
+                      <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKCOMP002">CEO인사말</a></li>  
+                      <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKCOMP003">주요연혁</a></li>  
+                      <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKCOMP004">조직도</a></li>  
+                      <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKCOMP005">사회책임경영</a></li>  
+                      <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKCOMP024">IBK윤리헌장</a></li>  
+                      <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKCOMP006">그룹사소개</a></li>  
+                      <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKCOMP107">영업점안내</a></li>
+  
+                      <li>
+                        <a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKCOMP109">경영정보</a>
+                        <ul>
+                          <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKCOMP009">주요경영지표</a></li>
+                          <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKCOMP010">재무현황</a></li>
+                          <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKCOMP011">경영공시</a></li>
+                          <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKCOMP012">신용등급</a></li>
+                        </ul>
+                      </li>
+  
+                      <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKCOMP113">홍보센터</a>
+  
+                        <ul>
+                          <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKCOMP114">보도자료/소식</a></li>  
+                          <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKCOMP116">공고</a></li>  
+                          <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKCOMP125">사회공헌</a></li>  
+                          <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKCOMP127">경매/공매</a></li>
+                        </ul>
+                      </li>
+  
+                      <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKCOMP121">채용정보</a>
+  
+                        <ul>
+                          <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKCOMP021">인재상</a></li>  
+                          <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKCOMP022">인사/복리후생</a></li>  
+                          <li><a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKCOMP122">채용공고</a></li>
+                        </ul>
+                      </li>
+                    </ul>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <!-- //allMenu -->
+        </div>
+      </div>
+      <span class="navbg"></span>
+    </header>
+
+    <div class="mainContent">
+      <div id="content">
+        <div id="contentBg" class="mcon">
+          <span class="darknessBg"></span>
+        </div>
+        <div>
+          <div class="contentBox">
+            <h2>New Finance, Happy Customers</h2>
+            <strong>새로운 금융, 행복한 고객</strong>
+            <p>벤처기업에서 중견, 중소기업 및 대기업에 이르기까지<br/>
+              최상의 금융서비스를 제공하는 여신전문금융회사</p>
+            
+            <ul>
+              <li><a href="#n">조회서비스</a></li>
+              <li><a href="#n">변경서비스</a></li>
+              <li><a href="#n">스탁론서비스</a></li>
+              <li><a href="#n">발급서비스</a></li>
+            </ul>
+          </div>
+        
+          <div class="contentNav">
+            <ul>
+              <li id="con1">
+                <div>
+                  <b>기업금융</b>
+                  <p>Corporate</p>
+                  <span class="test">팩토링, CP, 사모사채, 대출등의 방식을 통해 기업의 운전자금 시설자금을<br/>지원하고, 일시적 유동성 어려움을 겪는 중소기업을 지원</span>
+                  <div class="btnBox">
+                    <a href="#n">기업금융</a>
+                    <a href="#n">중소기업금융</a>
+                  </div>
+                </div>
+              </li>
+              <li id="con2">
+                <div>
+                  <b>투자금융</b>
+                  <p>Investment</p>
+                  <span>신기술사업자에 대한 투자 또는 기업 경영권 참여를 통해 사업구조 지배구조를<br/>개선하여 기업 가치 향상 및 투자 수익 추구</span>
+                  <div class="btnBox type1">
+                    <a href="#n">신기술투자</a>
+                    <a href="#n">메자닌투자</a>
+                    <a href="#n">PEF <i>(private Equity Fund)</i></a>
+                  </div>
+                </div>
+              </li>
+              <li id="con3">
+                <div>
+                  <b>할부/리스금융</b>
+                  <p>Installment</p>
+                  <span>고객이 필요로 하는 물건구입 대금을 금융회사가 대신 지급 또는  결제하고<br/>구매자가 원하는 기간동안 이를 분할하여 상환하는 금융상품</span>
+                  <div class="btnBox">
+                    <a href="#n">할부금융</a>
+                    <a href="#n">리스금융</a>
+                  </div>
+                </div>
+              </li>
+              <li id="con4">
+                <div>
+                  <b>리테일 금융</b>
+                  <p>Retail</p>
+                  <span>개인/개인사업자 고객의 다양한 니즈를 충족할 수 있도록 설계된 금융상품</span>
+                  <div class="btnBox type2">
+                    <a href="#n">스탁론</a>
+                    <a href="#n">메디칼론</a>
+                    <a href="#n">직장인신용대출</a>
+                    <a href="#n">비대면팩토링</a>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>      
+    </div>
+    
+    <h3 class="hidden" aria-hidden="true">부가서비스</h3>
+    <div class="contentBottom">
+      <h3 class="hidden" aria-hidden="true">부가서비스</h3>
+        <ul class="boxGray">
+          <li>
+            <h4>대출진행현황조회</h4>
+            <p>
+              온라인금융상품을 신청한 고객님의<br />
+              대출진행현황을 조회하실 수 있는<br />
+              서비스입니다.
+            </p>
+            <a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKPLUS001">조회 바로가기</a>
+          </li>
+          <li>
+            <h4>온라인약정</h4>
+            <p>
+              고객님이 직접 온라인으로 편리하게<br />
+              약정할 수있는 서비스 입니다.
+            </p>
+            <a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKMEDI009">약정 바로가기</a>
+          </li>
+          <li>
+            <h4>IBKC 상담서비스</h4>
+            <p>
+              <b>1577-1885</b>
+              상담 시간 평일 09:00~18:00
+            </p>
+            <button id="button6" type="button">전화상담신청</button>
+          </li>
+        </ul>
+
+        <div class="boxBottom">
+          <div>
+            <ul>
+              <li>
+                <a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKCOMP116">IBKC공고</a>
+              </li>
+              <li>
+                <a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKCOMP127">경매/공매물건조회</a>
+              </li>
+              <li>
+                <a target="_blank" href="https://gongsi.crefia.or.kr" title="새창 열기">할부금융비교공시</a>
+              </li>
+              <li>
+                <a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKCUST049">전자민원접수</a>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <ul class="tab">
+              <li class="on">
+                <div class="boxRow2">
+                  <div><button type="button">공지사항</button></div>
+                </div>
+                <div class="ct">
+                  <div class="more">
+                    <a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKCUST011"title="공지사항 더보기"><span>더보기+</span></a>
+                  </div>
+                  <ul id="noticeList">
+                    <li>
+                      <a href="javascript:moveCUST030(22803)">금융소비자보호규정 제정<span>2021-09-16</span></a>
+                    </li>
+                    <li>
+                      <a href="javascript:moveCUST030(22821)">금융소비자보호에 관한 내부통제규정 제정<span>2021-09-16</span></a>
+                    </li>
+                    <li>
+                      <a href="javascript:moveCUST030(22600)">대출계약시 개인신용평점 관련 유의사항 안내<span>2020-08-05</span></a>
+                    </li>
+                    <li>
+                      <a href="javascript:moveCUST030(21501)">금융주소한번에」서비스 종료 안내<span>2020-07-09</span></a>
+                    </li>
+                  </ul>
+                </div>
+              </li>
+              <li>
+                <div class="boxRow2">
+                  <div><button type="button">보도자료</button></div>
+                </div>
+                <div class="ct">
+                  <div class="more">
+                    <a href="https://www.ibkc.co.kr/ib20/mnu/MNUPCKCOMP114" title="보도자료 더보기"><span>더보기+</span></a>
+                  </div>
+                  <ul id="broadList">
+                    <li>
+                      <a href="javascript:moveCOMP115(22820)">IBK캐피탈, 위스타트에 저소득가정 어린이 급식비 지원<span>2021-09-15</span></a>
+                    </li>
+                    <li>
+                      <a href="javascript:moveCOMP115(22680)">IBK캐피탈, 독거노인종합지원센터에 후원금 전달<span>2021-07-27</span></a>
+                    </li>
+                    <li>
+                      <a href="javascript:moveCOMP115(22641)">IBK캐피탈, 암사재활원 '화재대피공간 마련사업' 지원<span>2021-07-12</span></a>
+                    </li>
+                    <li>
+                      <a href="javascript:moveCOMP115(22621)">IBK캐피탈, 한국장애인재단에 기부금 5000만원 전달<span>2021-07-01</span></a>
+                    </li>
+                  </ul>
+                </div>
+              </li>
+            </ul>
+            <!-- //tab -->
+          </div>
+        </div>
+          
+    </div>
+
+    <footer class="footer">
+      <div class="banner">
+        <ul>
+          <li>
+            <a target="_blank" href="http://www.fss.or.kr" title="새창 열기"><img src="https://www.ibkc.co.kr/hom/res/img/banner1.gif" alt="금융감독원"/></a>
+          </li>
+
+          <li>
+            <a target="_blank" href="http://fine.fss.or.kr/" title="새창 열기"><img src="https://www.ibkc.co.kr/hom/res/img/banner3.gif" alt="파인"/></a>
+          </li>
+          <li>
+            <a target="_blank" href="http://www.ibk.co.kr" title="새창 열기"><img src="https://www.ibkc.co.kr/hom/res/img/banner4.gif" alt="IBK 기업은행"/></a>
+          </li>
+        </ul>
+      </div>
+      <div class="commonWidt">
+        <div class="clause">
+          <div>
+            <a href="/ib20/mnu/MNUPCKRULE003">금융권사칭주의안내</a>
+            <a href="/ib20/mnu/MNUPCKRULE004">윤리경영</a>
+            <a href="/ib20/mnu/MNUPCKRULE005" class="color1"><b>채권추심가이드라인</b></a>
+            <a href="/ib20/mnu/MNUPCKRULE002" class="color1"><b>개인정보처리방침&lt;신용정보활용체제 포함&gt;</b></a>
+            <a href="/ib20/mnu/MNUPCKRULE006">이메일수신거부</a>
+            <a href="/ib20/mnu/MNUPCKSMAP001">사이트맵</a>
+            <a id="btnRemoveCust" href="/ib20/mnu/MNUPCKLOGN006">회원탈퇴</a>
+          </div>
+          <div>
+            <select id="selFamilySite" name="" title="관계사 선택">
+              <option value="0">IBK 기업은행</option>
+              <option value="1">IBK 투자증권</option>
+              <option value="2">IBK 시스템</option>
+              <option value="3">IBK 저축은행</option>
+              <option value="4">IBK 신용정보</option>
+              <option value="5">IBK 자산운용</option>
+              <option value="6">IBK 연금보험</option>
+              <option value="7">IBK 서비스</option>
+            </select>
+            <button type="button" class="btn7" title="새창 열기">
+              바로가기
+            </button>
+          </div>
+        </div>
+        <div class="addrMark">
+          <div class="addr">
+            <address>
+              <!-- 20200324 대표이사 수정 -->
+              <span>대표이사 : 최현숙</span>
+              <span>사업자등록번호 : 220-81-28519</span>
+              <span>대표전화 : 1577-1885</span>
+              <span>본사 : 서울특별시 강남구 테헤란로 414</span><br />
+            </address>
+            Copyright Ⓒ 2018 IBK CAPITAL All Rights Reserved.
+          </div>
+          <div class="mark" style="margin-top: 10px">
+            <a title="_blank" href="http://www.wa.or.kr/board/list.asp?BoardID=0006">
+              <img src="https://www.ibkc.co.kr/hom/res/img/wa.gif" alt="(사)한국장애인단체총연합회 한국웹접근성인증평가원 웹 접근성 우수사이트 인증마크(WA인증마크)"/>
+            </a>
+            <button type="button" class="bntSynergy" style="top: -14px; margin-right: 14px; width: 190px; height: 58px">
+              <img src="https://www.ibkc.co.kr/hom/res/img/footRight.jpg" alt="IBK캐피탈-IBK기업은행 시너지업"/>
+            </button>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </body>
+</html>
