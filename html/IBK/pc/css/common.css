@@ -36,6 +36,7 @@ header .nav > ul{position:relative;z-index:100;width:1140px;margin:0 auto;paddin
 header .nav > ul:after{display:block;content:"";clear:both}
 header .nav .depth1 > a{float:left;padding:0 18px;line-height:52px;height:52px;color:#fff;font-size:18px;font-family:"AppleSDGothicNeoB";letter-spacing:-1px}
 header .nav li.hamNav{position:absolute;line-height:52px;right:0}
+header .nav li.hamNav.on{right:4px}
 header .nav li.hamNav a{display:block;font-size:0;width:23px;height:16px;background:url("../img/navW.png") no-repeat;margin-top:16px}
 header .nav .depth2{display:none;position:absolute;background:#f5f5f5;top:52px;/*left:0;width:100%;*/left:-100%;width:300%;padding:36px 0 8px}
 
