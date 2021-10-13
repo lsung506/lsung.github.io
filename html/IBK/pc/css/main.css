@@ -1,0 +1,1557 @@
+@charset "utf-8";
+/* 2018-08-28 01:12 */
+body {
+  font-size: 14px;
+  color: #666;
+}
+body,
+input,
+select,
+textarea,
+button,
+label,
+pre {
+  letter-spacing: -0.04em;
+  font-family: "notokr-regular", Dotum, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -webkit-overflow-scrolling: touch;
+}
+.skipNav a {
+  height: 50px;
+  line-height: 50px;
+  padding: 0;
+  color: #fff;
+  background: #000;
+  text-align: center;
+  position: absolute;
+  top: -50px;
+  width: 100%;
+}
+.skipNav a:focus {
+  display: block;
+  z-index: 490;
+  height: 50px;
+  top: 0;
+}
+
+.commonWidt,
+.boxTop > div,
+#contentWrap > div,
+.bannerTop > div,
+.boxLogo {
+  width: 1140px;
+  margin: 0 auto;
+}
+.bannerTop {
+  background: #ebf4fc;
+  border-bottom: 1px solid #ccddee;
+  color: #00489f;
+  line-height: 1.5;
+}
+.bannerTop p:first-child > b {
+  font-size: 20px;
+  display: block;
+  margin-bottom: 10px;
+}
+.bannerTop > div {
+  padding: 25px 0 0 193px;
+  position: relative;
+  background: url(https://www.ibkc.co.kr/hom/res/img/bannerTop.png) 46px top
+    no-repeat;
+}
+.bannerTop > div .tail {
+  text-align: right;
+  margin: 20px 0 20px;
+}
+.bgt {
+  background-color: transparent;
+  color: #00489f;
+}
+.bannerTopClose {
+  background: url(https://www.ibkc.co.kr/hom/res/img/close2.png) center center
+    no-repeat;
+  width: 16px;
+  height: 16px;
+  text-indent: -9999px;
+  margin-left: 20px;
+}
+.imgArea {
+  margin-bottom: 10px;
+}
+.imgArea img {
+  max-width: 940px;
+}
+
+/*.main #contentWrap {border-top: 1px solid #ddd;}*/
+.main #contentWrap > div {
+  width: 1140px;
+  display: block;
+}
+.main #contents {
+  padding: 0;
+  overflow: visible;
+}
+.boxSlide {
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 50px;
+}
+.boxSlide > ul {
+  position: relative;
+  width: 5709px;
+}
+.boxSlide > ul > li {
+  background: #ccc;
+  height: 500px;
+  float: left;
+  white-space: nowrap;
+}
+.boxSlide > ul > li:nth-child(2) {
+  background: #000;
+}
+.boxSlide > ul > li:not(:first-child) {
+  display: none;
+}
+.boxControl > button.prev,
+.boxControl > button.next {
+  position: absolute;
+  top: 50%;
+  width: 50px;
+  height: 50px;
+  margin-top: -25px;
+}
+.boxControl > button.prev {
+  left: 0;
+}
+.boxControl > button.next {
+  right: 0;
+}
+.pagenation {
+  position: absolute;
+  bottom: 10px;
+  width: 100%;
+  text-align: center;
+}
+.pagenation > button {
+  width: 20px;
+  height: 20px;
+  margin: 0 5px;
+}
+.pagenation > button.on {
+  background: #f00;
+}
+.slideControl {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+.slideControl > button {
+  width: 20px;
+  height: 20px;
+  margin: 0 5px;
+}
+
+.boxBX {
+  position: relative;
+}
+.boxSide {
+  position: absolute;
+  right: 0;
+  top: 65px;
+  box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  width: 228px;
+}
+.boxSide > li {
+  float: left;
+  border-right: 1px solid #ebebeb;
+  border-bottom: 1px solid #ebebeb;
+  width: 114px;
+  height: 114px;
+  text-align: center;
+}
+.boxSide > li:nth-child(1) {
+  background: url(https://www.ibkc.co.kr/hom/res/img/sideR1.png) center 20px
+    no-repeat;
+}
+.boxSide > li:nth-child(2) {
+  background: url(https://www.ibkc.co.kr/hom/res/img/sideR2.png) center 20px
+    no-repeat;
+}
+.boxSide > li:nth-child(3) {
+  background: url(https://www.ibkc.co.kr/hom/res/img/sideR3.png) center 20px
+    no-repeat;
+}
+.boxSide > li:nth-child(4) {
+  background: url(https://www.ibkc.co.kr/hom/res/img/sideR4.png) center 20px
+    no-repeat;
+}
+.boxSide > li > a {
+  text-decoration: none;
+  display: inline-block;
+  width: 100%;
+  height: 100%;
+  font-size: 12px;
+  padding-top: 75px;
+  color: #444;
+}
+/* ================================================== 공통요소 ================================================== */
+.boxRow2 {
+  display: table;
+  width: 100%;
+}
+.boxRow2 > div {
+  display: table-cell;
+}
+.boxRow4 {
+  display: table;
+  width: 100%;
+}
+.boxRow4 > div {
+  display: table-cell;
+}
+.boxRow5 {
+  display: table;
+  width: 100%;
+}
+.boxRow5 > div {
+  display: table-cell;
+  width: auto;
+  text-align: center;
+}
+
+/* Footer */
+.footer {
+  padding-bottom: 30px;
+  color: #767676;
+}
+.commonWidt {
+  position: relative;
+}
+address > span {
+  margin-right: 10px;
+}
+.banner {
+  height: 80px;
+  line-height: 80px;
+  border-bottom: 1px solid #ddd;
+}
+.banner a {
+  display: block;
+  height: 100%;
+  width: 400px;
+  line-height: 80px;
+}
+.banner > ul {
+  display: table;
+  width: 1140px;
+  margin: 0 auto;
+}
+.banner > ul > li {
+  display: table-cell;
+  text-align: center;
+}
+.banner > ul > li img {
+  vertical-align: middle;
+}
+.footer a {
+  color: #767676;
+}
+.mark {
+  position: absolute;
+  right: 0;
+  top: 50px;
+  width: 30%;
+  display: table-cell;
+  vertical-align: middle;
+}
+.mark > img {
+  margin-top: 20px;
+}
+.mark > button {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  background-color: transparent;
+}
+
+.clause {
+  height: 40px;
+  line-height: 40px;
+  margin: 20px 0;
+  display: table;
+  width: 100%;
+}
+.clause > div {
+  display: table-cell;
+}
+.clause > div > a {
+  margin-right: 20px;
+}
+.clause > div:last-child {
+  text-align: right;
+}
+
+.addrMark {
+  margin-bottom: 30px;
+}
+.addr {
+  display: table-cell;
+  vertical-align: middle;
+}
+
+.siteMap {
+  overflow: hidden;
+}
+.siteMap > ul > li {
+  padding: 20px;
+  float: left;
+  width: 25%;
+  display: block;
+}
+.siteMap > ul > li > div {
+  margin-bottom: 30px;
+}
+.siteMap > ul > li > div > p {
+  display: block;
+  width: 100%;
+  border-bottom: 1px solid #0092d7;
+  padding-bottom: 12px;
+  line-height: 1;
+  margin-bottom: 12px;
+  background: url(https://www.ibkc.co.kr/hom/res/img/bullet2.png) right 4px
+    no-repeat;
+}
+.siteMap > ul > li > div > p > b {
+  font-size: 24px;
+  color: #3d6fc6;
+}
+/*.siteMap>ul>li>div ~ li,.siteMap>ul>li>div:first-child {min-height: 419px;}*/
+.siteMap > ul > li:nth-child(n + 5) {
+  position: relative;
+  top: -280px;
+}
+.siteMap > ul > li:first-child,
+.siteMap > ul > li:nth-child(5) {
+  padding-left: 0;
+}
+.siteMap > ul > li:nth-child(4) {
+  padding-right: 0;
+}
+.siteMap > ul > li > div > ul > li > a {
+  padding: 5px 0;
+  display: block;
+  color: #444;
+  font-size: 16px;
+  line-height: 1.3;
+}
+.siteMap > ul > li > div > ul > li > ul {
+  padding-left: 10px;
+  margin-bottom: 15px;
+}
+.siteMap > ul > li > div > ul > li > ul > li > a {
+  padding: 5px 0;
+  display: block;
+  padding-left: 8px;
+  background: url(https://www.ibkc.co.kr/hom/res/img/bullet.gif) 0 12px
+    no-repeat;
+}
+#contents .siteMap a {
+  color: #444;
+  text-decoration: none;
+}
+#contents .siteMap > ul > li > div > ul > li > ul > li > a:hover {
+  color: #00489f;
+}
+
+.box3ea {
+  display: table;
+  width: 100%;
+  margin-bottom: 50px;
+}
+.box3ea > li {
+  display: table-cell;
+  width: 20%;
+  padding: 0 10px;
+}
+.box3ea > li:first-child {
+  padding-left: 0;
+}
+.box3ea > li:last-child {
+  padding-right: 0;
+}
+.box3ea > li > div {
+  height: 370px;
+  padding: 35px 30px 30px;
+  color: #fff;
+  position: relative;
+  box-shadow: 20px 35px 20px rgba(0, 0, 0, 0.1);
+} /* 20190220 수정 */
+.box3ea > li > div {
+  height: 370px;
+  padding: 30px;
+  color: #fff;
+  position: relative;
+  box-shadow: 20px 35px 20px rgba(0, 0, 0, 0.1);
+} /* 20190222 수정 */
+.box3ea > li:nth-child(1) > div {
+  background: #0073e6;
+} /* 20190220 수정 */
+.box3ea > li:nth-child(2) > div {
+  background: #004fbd;
+} /* 20190220 수정 */
+.box3ea > li:nth-child(3) > div {
+  background: #3976cf;
+} /* 20190220 수정 */
+.box3ea > li:nth-child(4) > div {
+  background: #00479c;
+} /* 20190220 추가 */
+.box3ea > li:nth-child(5) > div {
+  background: #1545a4;
+} /* 20200219 추가 */
+.box3ea > li > div > p {
+  line-height: 1.5;
+} /* 20190222 수정 */
+.box3ea > li > div > h2 {
+  font-size: 27px;
+  margin-bottom: 10px;
+  color: #fff;
+} /* 20190222 수정 */
+.box3ea > li > div > div {
+  position: absolute;
+  bottom: 30px;
+  left: 30px;
+  width: calc(100% - 60px);
+  width: -moz-calc(100% - 60px);
+  width: -webkit-calc(100% - 60px);
+} /* 20190220 수정 */
+.box3ea > li > div > div button {
+  width: 100%;
+  height: 48px;
+  line-height: 48px;
+  color: #fff;
+  font-size: 16px;
+}
+.box3ea > li:nth-child(1) > div button {
+  background: #0066cc;
+} /* 20190220 수정 */
+.box3ea > li:nth-child(2) > div button {
+  background: #08458a;
+} /* 20190220 수정 */
+.box3ea > li:nth-child(3) > div button {
+  background: #3265b3;
+} /* 20190220 수정 */
+.box3ea > li:nth-child(4) > div button {
+  background: #003f8c;
+} /* 20190220 추가 */
+.box3ea > li:nth-child(5) > div button {
+  background: #062a72;
+} /* 20200219 추가 */
+.box3ea > li > div > div button:hover {
+  background: #fff;
+}
+.box3ea > li:nth-child(1) > div button:hover {
+  color: #0eaddd;
+} /* 20190220 수정 */
+.box3ea > li:nth-child(2) > div button:hover {
+  color: #08458a;
+} /* 20190220 수정 */
+.box3ea > li:nth-child(3) > div button:hover {
+  color: #3265b3;
+} /* 20190220 수정 */
+.box3ea > li:nth-child(4) > div button:hover {
+  color: #003f8c;
+} /* 20190220 추가 */
+.box3ea > li:nth-child(5) > div button:hover {
+  color: #062a72;
+} /* 20200219 추가 */
+
+.midBanner {
+  display: table;
+  width: 100%;
+  margin-bottom: 50px;
+}
+.midBanner > li {
+  display: table-cell;
+  width: 16.6666%;
+  height: 30px;
+  border-right: 1px solid #ccc;
+  text-align: center;
+  color: #444;
+  font-size: 17px;
+}
+.midBanner > li > i {
+  width: 30px;
+  height: 30px;
+  display: inline-block;
+  vertical-align: middle;
+  margin-right: 10px;
+}
+.midBanner > li:nth-child(1) > i {
+  background: url(https://www.ibkc.co.kr/hom/res/img/mb1.png) center center
+    no-repeat;
+}
+.midBanner > li:nth-child(2) > i {
+  background: url(https://www.ibkc.co.kr/hom/res/img/mb2.png) center center
+    no-repeat;
+}
+.midBanner > li:nth-child(3) > i {
+  background: url(https://www.ibkc.co.kr/hom/res/img/mb3_1.png) center center
+    no-repeat;
+}
+.midBanner > li:nth-child(4) > i {
+  background: url(https://www.ibkc.co.kr/hom/res/img/mb4.png) center center
+    no-repeat;
+}
+.midBanner > li:nth-child(5) > i {
+  background: url(https://www.ibkc.co.kr/hom/res/img/mb5.png) center center
+    no-repeat;
+}
+.midBanner > li:nth-child(6) > i {
+  background: url(https://www.ibkc.co.kr/hom/res/img/mb6.png) center center
+    no-repeat;
+}
+.midBanner > li:last-child {
+  border-right: none;
+}
+
+.boxGray {
+  display: table;
+  width: 100%;
+  height: 295px;
+  border: 1px solid #ddd;
+  background: #f5f7fa;
+}
+.boxGray > li {
+  display: table-cell;
+  width: 33.3333%;
+  padding: 50px 40px;
+}
+.boxGray > li > p {
+  background: url(https://www.ibkc.co.kr/hom/res/img/iconMain1.png) 0 0
+    no-repeat;
+  padding-left: 80px;
+  height: 100px;
+}
+.boxGray > li > p > b {
+  font-size: 32px;
+  display: block;
+}
+.boxGray > li:nth-child(2) > p {
+  background: url(https://www.ibkc.co.kr/hom/res/img/iconMain2.png) 0 0
+    no-repeat;
+}
+.boxGray > li:nth-child(3) > p {
+  background: url(https://www.ibkc.co.kr/hom/res/img/iconMain3.png) 0 0
+    no-repeat;
+}
+.boxGray > li > a {
+  display: inline-block;
+  height: 34px;
+  line-height: 34px;
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 0 20px;
+  font-size: 14px;
+  float: right;
+  margin-top: 14px;
+}
+.boxGray > li > button {
+  width: 100%;
+  height: 48px;
+  line-height: 48px;
+  color: #fff;
+  font-size: 16px;
+  background: #3d6fc6;
+}
+.btn7 {
+  display: inline-block;
+  height: 30px;
+  line-height: 30px;
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 0 20px;
+  font-size: 14px;
+}
+.boxBottom {
+  display: table;
+  border-right: 1px solid #ddd;
+  border-left: 1px solid #ddd;
+  margin-bottom: 80px;
+  width: 100%;
+}
+.boxBottom > div {
+  display: table-cell;
+  height: 295px;
+  border-bottom: 1px solid #ddd;
+  vertical-align: top;
+}
+.boxBottom > div:first-child {
+  width: 390px;
+}
+.boxBottom > div:first-child > ul {
+  overflow: hidden;
+}
+.boxBottom > div:first-child > ul > li {
+  border-bottom: 1px solid #ddd;
+  border-right: 1px solid #ddd;
+  width: 50%;
+  float: left;
+  height: 147px;
+  text-align: center;
+  color: #444;
+  background: url(https://www.ibkc.co.kr/hom/res/img/mainIcon1.png) center 40px
+    no-repeat;
+}
+.boxBottom > div:first-child > ul > li > a {
+  display: block;
+  height: 100%;
+  width: 100%;
+  padding-top: 95px;
+}
+.boxBottom > div:first-child > ul > li:nth-child(2) {
+  background: url(https://www.ibkc.co.kr/hom/res/img/mainIcon2.png) center 40px
+    no-repeat;
+}
+.boxBottom > div:first-child > ul > li:nth-child(3) {
+  background: url(https://www.ibkc.co.kr/hom/res/img/mainIcon3.png) center 40px
+    no-repeat;
+}
+.boxBottom > div:first-child > ul > li:nth-child(4) {
+  background: url(https://www.ibkc.co.kr/hom/res/img/mainIcon4.png) center 40px
+    no-repeat;
+}
+.boxBottom > div:first-child > ul > li:nth-child(3),
+.boxBottom > div:first-child > ul > li:nth-child(4) {
+  border-bottom: none;
+}
+.boxBottom > div:last-child {
+  padding: 60px 40px 0;
+}
+
+.tab {
+  position: relative;
+}
+.tab .boxRow2 button {
+  background: #fff;
+  color: #666;
+  font-size: 20px;
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+.tab > li:last-child .boxRow2 button {
+  left: 120px;
+}
+.tab .boxRow2 a {
+  position: absolute;
+  right: 0;
+  top: 0;
+  background: url(https://www.ibkc.co.kr/hom/res/img/plus.gif) center center
+    no-repeat;
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  text-indent: -9999px;
+}
+.tab .boxRow2 a > span {
+  text-indent: -9999px;
+  opacity: 0;
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+}
+.tab .ct {
+  position: relative;
+  top: 55px;
+}
+.tab .ct,
+.tab > li a {
+  display: none;
+}
+.tab > li.on .ct,
+.tab > li.on a {
+  display: block;
+}
+.tab > li.on button {
+  color: #3d6fc6;
+  text-decoration: underline;
+}
+.tab .ct ul > li {
+  margin-bottom: 15px;
+  overflow: hidden;
+}
+.tab .ct ul > li > a {
+  display: block;
+  line-height: 20px;
+}
+.tab .ct ul > li > a > i {
+  display: inline-block;
+  width: 37px;
+  height: 18px;
+  margin-right: 7px;
+  background: url(https://www.ibkc.co.kr/hom/res/img/new.png) center center
+    no-repeat;
+  text-indent: -9999px;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+.tab .ct ul > li > a > span {
+  float: right;
+}
+.tab .ct .more {
+  position: absolute;
+  top: -50px;
+  right: 0;
+}
+
+/*.bx-wrapper {position: relative;}*/
+.bx-controls {
+  position: absolute;
+  bottom: 20px;
+}
+.bx-controls-direction {
+  margin-left: 40px;
+}
+.bx-prev,
+.bx-next,
+.bx-stop {
+  width: 24px;
+  height: 24px;
+  text-indent: -9999px;
+  display: inline-block;
+  margin: 0 3px;
+}
+.bx-prev {
+  background: url(https://www.ibkc.co.kr/hom/res/img/bxPrev.png) center center
+    no-repeat;
+}
+.bx-next {
+  background: url(https://www.ibkc.co.kr/hom/res/img/bxNext.png) center center
+    no-repeat;
+}
+.bx-stop {
+  background: url(https://www.ibkc.co.kr/hom/res/img/bxStop.png) center center
+    no-repeat;
+  position: absolute;
+  top: 295px;
+  left: 101px;
+}
+.bx-pager {
+  position: absolute;
+  bottom: 3px;
+}
+.bx-pager-item {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  margin: 0 5px;
+}
+.bx-pager-item > a {
+  background: #000;
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  text-align: center;
+}
+.bx-pager-item .active {
+  background: #f00;
+}
+.bxSlider > div {
+  padding-top: 90px;
+  padding-left: 12px;
+  height: 339px;
+}
+.bxSlider > div > b {
+  font-size: 42px;
+  color: #111;
+  line-height: 1.3;
+  display: block;
+  margin-bottom: 20px;
+}
+
+/* Modal and Loading */
+.modal,
+.loading,
+.popUp {
+  width: 100%;
+  height: 100%;
+  position: fixed;
+  z-index: 900;
+  top: 0;
+  left: 0;
+  display: none;
+}
+.loading {
+  text-align: center;
+  text-align: center;
+}
+.dim {
+  width: 100%;
+  height: 100%;
+  position: fixed;
+  z-index: 900;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background: rgba(0, 0, 0, 0.7);
+}
+.loading .dim {
+  background: rgba(255, 255, 255, 0.7);
+}
+
+/*.loadingImg {top: 50%; margin-top: -53px !important;}*/
+.modal.type1 {
+  background: #ccc;
+}
+.modalHead {
+  height: 50px;
+  line-height: 50px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+  padding: 0 20px;
+}
+.boxModal {
+  width: 300px;
+  min-height: 100px;
+  background: #fff;
+  margin: 0 auto;
+  position: relative;
+  z-index: 910;
+  text-align: center;
+  line-height: 1.5;
+  overflow: hidden;
+}
+.boxModal h3,
+.popUp h3 {
+  margin-bottom: 15px;
+  font-size: 17px;
+  font-family: "notokr-medium";
+  font-weight: normal;
+}
+.boxModal p {
+  padding: 40px 0;
+  color: #444;
+}
+.boxImg {
+  width: 106px;
+  height: 106px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 910;
+}
+.boxImg img {
+  width: 100%;
+  height: 100%;
+}
+.btnClose {
+  background: url(https://www.ibkc.co.kr/hom/res/img/closeModal.png) 0 0
+    no-repeat;
+  top: 18px;
+  right: 18px;
+  width: 13px;
+  height: 13px;
+  text-indent: -9999px;
+  position: absolute;
+}
+
+/* Error */
+.boxError {
+  width: 100%;
+  height: 100%;
+  display: table;
+  text-align: center;
+  color: #444;
+  font-size: 24px;
+}
+.boxError > div {
+  display: table-cell;
+  vertical-align: middle;
+  text-align: center;
+}
+.boxError > div > div {
+  display: block;
+  width: 700px;
+  margin: 0 auto;
+  border-bottom: 1px solid #ccddee;
+}
+.boxError > div .logo {
+  text-align: left;
+  background: url(https://www.ibkc.co.kr/hom/res/img/bgLogo.gif) 0 bottom
+    no-repeat;
+  padding: 12px 0;
+}
+.boxError > div .contents {
+  padding: 60px 0;
+}
+
+/* Popup */
+.boxPopup {
+  width: 900px;
+  background: #fff;
+  margin: 0 auto;
+  position: relative;
+  z-index: 910;
+  line-height: 1.5;
+  left: 0;
+  top: 0;
+  padding-bottom: 38px;
+}
+.boxPopup.w700 {
+  width: 700px;
+}
+.boxPopup.w400 {
+  width: 400px;
+}
+.popUp .col3 {
+  display: table;
+  width: auto;
+  margin: 0 auto;
+  overflow: hidden;
+}
+.popUp .col3 > div {
+  display: table-cell;
+  width: 450px;
+  float: left;
+  margin: 0 10px;
+}
+.popUp .col3 .boxPopup {
+  width: 450px;
+}
+.headerPop {
+  width: 100%;
+  height: 60px;
+  line-height: 58px;
+  background: #014d9f;
+  color: #fff;
+  font-family: "notokr-medium";
+  font-weight: normal;
+  padding: 0 22px;
+  font-size: 20px;
+  position: relative;
+  z-index: 100;
+}
+.headerPop b {
+  font-family: "notokr-medium";
+  font-weight: normal;
+  color: #fff;
+}
+.footerPop {
+  width: 100%;
+  height: 85px;
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  background: url(https://www.ibkc.co.kr/hom/res/img/footerPop.png) 0 0 repeat-x;
+  padding: 30px 15px 14px;
+  z-index: 2;
+}
+.contentPop {
+  padding: 15px;
+  background: url(https://www.ibkc.co.kr/hom/res/img/bgb.png) center center
+    no-repeat;
+  line-height: 1.5;
+  min-height: 250px;
+  overflow-y: auto;
+  max-height: 550px;
+  position: relative;
+}
+.contentPop > div {
+  margin-bottom: 40px;
+}
+.contentPop > div:last-child {
+  margin-bottom: 0;
+}
+.contentPop2 {
+  padding: 15px;
+  background: url(https://www.ibkc.co.kr/hom/res/img/bgb.png) center center
+    no-repeat;
+  line-height: 1.5;
+  position: relative;
+}
+.contentPop2 > div {
+  margin-bottom: 40px;
+}
+.contentPop2 > div:last-child {
+  margin-bottom: 0;
+}
+.closePop {
+  position: absolute;
+  right: 30px;
+  top: 28px;
+  background: url(https://www.ibkc.co.kr/hom/res/img/closePop.png) 0 0 no-repeat;
+  background-size: 23px 23px;
+  text-indent: -9999em;
+  display: inline-block;
+  width: 23px;
+  height: 23px;
+}
+.closePop2 {
+  position: absolute;
+  right: 30px;
+  top: 28px;
+  background: url(https://www.ibkc.co.kr/hom/res/img/closePop2.png) 0 0
+    no-repeat;
+  background-size: 23px 23px;
+  text-indent: -9999em;
+  display: inline-block;
+  width: 23px;
+  height: 23px;
+}
+.infoSmall {
+  text-align: center;
+}
+.infoSmall > img {
+  margin-bottom: 10px;
+}
+.infoSmall p:first-of-type > b {
+  font-size: 24px;
+  margin-bottom: 25px;
+  letter-spacing: -0.06em;
+}
+.infoSmall p:last-of-type {
+  margin-bottom: 30px;
+}
+.agreePop.infoSmall {
+  text-align: left;
+}
+.agreePop.infoSmall p:first-of-type > b {
+  font-size: 14px;
+}
+.titlePost {
+  font-size: 20px;
+  margin-bottom: 10px;
+  text-align: left;
+}
+.noSearch {
+  margin-bottom: 30px;
+}
+.synergyPop {
+  width: 1140px;
+  height: 750px;
+  position: relative;
+  background: #fff url(https://www.ibkc.co.kr/hom/res/img/synergy.png) 70px 50px
+    no-repeat;
+  z-index: 930;
+}
+.synergyPop > div:first-child {
+  display: inline-block;
+  width: 400px;
+  margin: 50px 70px;
+}
+.synergyPop > div:first-child > p:nth-child(1) {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+.synergyPop > div:first-child > p:nth-child(1) > b {
+  color: #00489f;
+}
+.synergyPop > div:first-child > p:nth-child(1) > b > span {
+  color: #0092d7;
+}
+.synergyPop > div:first-child > p:nth-child(2) {
+  font-size: 18px;
+  margin-bottom: 20px;
+  color: #111;
+}
+.synergyPop > div:first-child > p:nth-child(3) {
+  font-size: 16px;
+  margin-bottom: 10px;
+  color: #3d6fc6;
+  line-height: 2;
+}
+
+/* Main Banner */
+.bannerPop {
+  width: auto;
+  color: #444;
+  min-width: 480px;
+  height: 800px;
+  position: relative;
+  overflow: hidden;
+}
+.bannerPop .top {
+  height: 70px;
+  padding: 20px 0;
+  color: #fff;
+  background: #0092d7 url(https://www.ibkc.co.kr/hom/res/img/bannerTop.jpg) 20px
+    top no-repeat;
+  font-size: 24px;
+  text-align: center;
+}
+.bannerPop .mid {
+  line-height: 1.8;
+  padding: 30px;
+}
+.bannerPop .tail,
+.boxPopup .tail {
+  height: 38px;
+  line-height: 36px;
+  padding: 0 20px;
+  position: absolute;
+  background: #f8f8f8;
+  border-top: 1px solid #ddd;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+}
+.bannerPop .tail > button,
+.boxPopup .tail > button {
+  position: absolute;
+  top: 11px;
+  right: 20px; /*background: url(https://www.ibkc.co.kr/hom/res/img/close2.png) center center no-repeat;*/ /*width: 16px;*/
+  line-height: 16px;
+  height: 16px; /*text-indent: -9999px;*/
+  background-color: transparent;
+}
+
+.gOpen {
+  position: relative;
+  min-height: 360px;
+  z-index: 0;
+}
+.gOpen > div {
+  position: absolute;
+  top: 303px;
+  left: 44px;
+  z-index: 2;
+}
+.gOpen > div > button {
+  color: transparent;
+  width: 165px;
+  height: 40px;
+  line-height: 1;
+  padding: 0; /*text-indent: -9999px;*/
+  background-color: transparent;
+  font-size: 30px;
+}
+
+.gOpen2 {
+  position: relative;
+  z-index: 0;
+}
+.gOpen2 > div {
+  position: absolute;
+  top: 303px;
+  left: 44px;
+  z-index: 2;
+}
+.gOpen2 > div > button {
+  color: transparent;
+  width: 165px;
+  height: 40px;
+  line-height: 1;
+  padding: 0; /*text-indent: -9999px;*/
+  background-color: transparent;
+  font-size: 30px;
+}
+
+/* Common */
+h2 {
+  font-size: 32px;
+  color: #00489f;
+  letter-spacing: -0.06em;
+}
+h3 {
+  font-size: 32px;
+  color: #111;
+  margin-bottom: 10px;
+  letter-spacing: -0.06em;
+}
+h4 {
+  font-size: 20px;
+  color: #111;
+  margin-bottom: 20px;
+}
+
+hr.hr1 {
+  display: block;
+  height: 1px;
+  border: none;
+  background: url(https://www.ibkc.co.kr/hom/res/img/hr.gif) 0 0 repeat-x;
+  margin: 15px 0;
+}
+.boxClause .hr1 {
+  margin: 25px 0 30px;
+}
+hr.hr2 {
+  display: block;
+  border: none;
+  height: 30px;
+  background: transparent;
+}
+.color1 {
+  color: #111 !important;
+}
+.color2,
+.color2 b {
+  color: #00489f;
+}
+
+.m0 {
+  margin: 0;
+}
+.mt5 {
+  margin-top: 5px !important;
+}
+.mt10 {
+  margin-top: 10px !important;
+}
+.mt15 {
+  margin-top: 15px !important;
+}
+.mt20 {
+  margin-top: 20px !important;
+}
+.mt25 {
+  margin-top: 25px !important;
+}
+.mt30 {
+  margin-top: 30px !important;
+}
+.mt40 {
+  margin-top: 40px !important;
+}
+.mt50 {
+  margin-top: 50px !important;
+}
+.mt100 {
+  margin-top: 100px !important;
+}
+
+.mb0 {
+  margin-bottom: 0px !important;
+}
+.mb5 {
+  margin-bottom: 5px !important;
+}
+.mb10 {
+  margin-bottom: 10px !important;
+}
+.mb15 {
+  margin-bottom: 15px !important;
+}
+.mb20 {
+  margin-bottom: 20px !important;
+}
+.mb25 {
+  margin-bottom: 25px !important;
+}
+.mb30 {
+  margin-bottom: 30px !important;
+}
+.mb35 {
+  margin-bottom: 33px !important;
+}
+.mb40 {
+  margin-bottom: 40px !important;
+}
+.mb45 {
+  margin-bottom: 45px !important;
+}
+.mb50 {
+  margin-bottom: 50px !important;
+}
+
+.ml0 {
+  margin-left: 0 !important;
+}
+.ml5 {
+  margin-left: 5px !important;
+}
+.ml10 {
+  margin-left: 10px !important;
+}
+.ml15 {
+  margin-left: 15px !important;
+}
+.ml20 {
+  margin-left: 20px !important;
+}
+.ml25 {
+  margin-left: 25px !important;
+}
+.ml30 {
+  margin-left: 30px !important;
+}
+
+.mr0 {
+  margin-right: 0px !important;
+}
+.mr5 {
+  margin-right: 5px !important;
+}
+.mr10 {
+  margin-right: 10px !important;
+}
+.mr15 {
+  margin-right: 15px !important;
+}
+.mr20 {
+  margin-right: 20px !important;
+}
+.mr25 {
+  margin-right: 25px !important;
+}
+.mr30 {
+  margin-right: 30px !important;
+}
+
+.pr5 {
+  padding-right: 5px !important;
+}
+.pr10 {
+  padding-right: 10px !important;
+}
+.pr30 {
+  padding-right: 30px !important;
+}
+.pl5 {
+  padding-left: 5px !important;
+}
+.pl10 {
+  padding-left: 10px !important;
+}
+.pl30 {
+  padding-left: 30px !important;
+}
+
+.paddingType1 {
+  padding: 15px 0;
+}
+.w20 {
+  width: 20px !important;
+}
+.w5p {
+  width: 5% !important;
+}
+.w10p {
+  width: 10% !important;
+}
+.w15p {
+  width: 15% !important;
+}
+.w20p {
+  width: 20% !important;
+}
+.w25p {
+  width: 25% !important;
+}
+.w30p {
+  width: 30% !important;
+}
+.w35p {
+  width: 35% !important;
+}
+.w40p {
+  width: 40% !important;
+}
+.w45p {
+  width: 45% !important;
+}
+.w50p {
+  width: 50% !important;
+}
+.w55p {
+  width: 55% !important;
+}
+.w60p {
+  width: 60% !important;
+}
+.w65p {
+  width: 65% !important;
+}
+.w70p {
+  width: 70% !important;
+}
+.w75p {
+  width: 75% !important;
+}
+.w80p {
+  width: 80% !important;
+}
+.w85p {
+  width: 85% !important;
+}
+.w90p {
+  width: 90% !important;
+}
+.w95p {
+  width: 95% !important;
+}
+.w100p {
+  width: 100% !important;
+}
+.withAuto {
+  width: auto !important;
+}
+.num1 {
+  width: 100px;
+}
+.num2 {
+  width: 150px;
+}
+.num3 {
+  width: 200px;
+}
+.wsn {
+  white-space: normal !important;
+}
+.wsw {
+  white-space: pre-wrap !important;
+}
+
+.tar {
+  text-align: right;
+}
+.tac,
+.dataTables_empty {
+  text-align: center;
+}
+.tal {
+  text-align: left;
+}
+
+.vat,
+.vat > div {
+  vertical-align: top !important;
+}
+.vam,
+tbody.vam > tr > th {
+  vertical-align: middle !important;
+}
+.vab {
+  vertical-align: bottom !important;
+}
+
+.clear {
+  clear: both;
+  content: "";
+  display: block;
+}
+.hide {
+  display: none;
+}
+.hidden {
+  visibility: hidden;
+  height: 0;
+  width: 0;
+}
+.show {
+  display: block;
+}
+.dib {
+  display: inline-block;
+}
+.bdn {
+  border: none !important;
+}
+
+b {
+  font-family: "notokr-medium";
+  font-weight: normal;
+  color: #111;
+}
+#contents a {
+  color: #444;
+  text-decoration: none;
+}
+
+/* Focus */
+/*a:link, a:hover, a:active, a:focus {text-decoration:none;}*/
+/*a:focus, button:focus {outline: 1px solid #ccddee;} */
+/*#contents a {color: #237ae3; text-decoration: underline;}*/
+/*.tab3 button:focus, .tab4 a:focus, .tab1 button:focus {outline: none;}*/
+.radio:focus,
+.check:focus {
+  outline: 1px solid #ccddee;
+}
+
+/* redefind */
+.ui-datepicker-trigger {
+  background: transparent;
+  padding-top: 4px;
+  padding-left: 4px;
+  width: 30px;
+  border: none;
+}
+.datepicker {
+  width: 100px;
+}
+
+.jconfirm.jconfirm-my-theme .jconfirm-bg {
+  background: rgba(0, 0, 0, 0.7);
+}
+.jconfirm.jconfirm-my-theme .jconfirm-box {
+  text-align: center;
+  margin: 0 auto;
+  width: 300px;
+  padding: 0px;
+  border-radius: 0px;
+}
+.jconfirm.jconfirm-my-theme .jconfirm-box.loading {
+}
+.jconfirm.jconfirm-my-theme .jconfirm-box.loading:before {
+}
+.jconfirm.jconfirm-my-theme .jconfirm-box.loading:after {
+}
+.jconfirm.jconfirm-my-theme .jconfirm-box .jconfirm-closeIcon {
+  background: url(https://www.ibkc.co.kr/hom/res/img/closeModal.png) 0 0
+    no-repeat;
+  top: 18px;
+  right: 18px;
+  width: 13px;
+  height: 13px;
+  text-indent: -9999px;
+  position: absolute;
+}
+.jconfirm.jconfirm-my-theme .jconfirm-box .jconfirm-title-c {
+  font-size: 17px;
+  font-family: "notokr-medium";
+  font-weight: normal;
+  height: 50px;
+  line-height: 50px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+  padding: 0 20px;
+  color: #111;
+}
+.jconfirm.jconfirm-my-theme .jconfirm-box .jconfirm-content-pane {
+  margin: 40px 0;
+  padding: 0 10px;
+  color: #444;
+}
+.jconfirm.jconfirm-my-theme .jconfirm-box .jconfirm-content {
+  word-break: break-all;
+}
+.jconfirm.jconfirm-my-theme .jconfirm-box .jconfirm-buttons {
+}
+.jconfirm.jconfirm-my-theme .jconfirm-box .jconfirm-buttons button {
+  padding: 0px;
+  margin: 0px;
+  border-radius: 0px;
+  border-right: 1px solid #e3e3e3;
+  float: left;
+  text-align: center;
+  line-height: 40px;
+  height: 40px;
+  display: inline-block;
+  background: #fff;
+  color: #999;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  border-top: 1px solid #e3e3e3;
+  font-family: "notokr-medium";
+  font-weight: normal;
+  width: 50%;
+}
+.jconfirm.jconfirm-my-theme .jconfirm-box .jconfirm-buttons button:last-child {
+  border-right: none;
+}
+.jconfirm.jconfirm-my-theme .jconfirm-box .jconfirm-buttons button:only-child {
+  width: 100%;
+}
+.jconfirm.jconfirm-my-theme .jconfirm-box .jconfirm-buttons button.on {
+  color: #00489f;
+}

@@ -1,0 +1,1593 @@
+@charset "utf-8";
+/* 2018-09-20 */
+/* Layout */
+body {
+  line-height: 1;
+  color: #666;
+  font-size: 14px;
+}
+body,
+input,
+select,
+textarea,
+button,
+label {
+  letter-spacing: -0.04em;
+  font-family: "notokr-regular", Dotum, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -webkit-overflow-scrolling: touch;
+}
+strong {
+  font-weight: normal;
+  font-family: notokr-medium;
+}
+label {
+  line-height: 1.3;
+}
+.fcBB {
+  font-family: "notokr-bold";
+}
+
+.header {
+  position: fixed;
+  top: 0;
+  z-index: 10;
+  display: table;
+  width: 100%;
+  height: 55px;
+  padding: 0 15px;
+  background: #fff;
+}
+.header.shadow {
+  box-shadow: 1px 1px 5px 2px rgba(0, 0, 0, 0.08);
+}
+.header img {
+  height: 25px;
+  vertical-align: middle;
+}
+.header button {
+  height: 55px;
+  width: 40px;
+  text-indent: -9999px;
+}
+.header h1 {
+  display: inline-block;
+  position: relative;
+}
+.header > div {
+  display: table-cell;
+  width: 33.3333%;
+  text-align: center;
+}
+.header > div:first-child {
+  text-align: left;
+}
+.header > div:last-child {
+  text-align: right;
+}
+
+.footer {
+  overflow: hidden;
+  background: #f2f2f2;
+  height: 263px;
+  padding-bottom: 55px;
+}
+.boxCall {
+  line-height: 60px;
+  display: table;
+  width: 100%;
+  border-bottom: 1px solid #ebebeb;
+  padding: 0 10px;
+}
+.boxCall > div {
+  display: table-cell;
+}
+.boxCall b {
+  color: #111;
+}
+.addr {
+  color: #767676;
+  font-size: 11px;
+  padding: 22px 0;
+  margin-bottom: 55px;
+  line-height: 1.5;
+  text-align: left;
+}
+.addr a {
+  color: #444;
+  font-size: 11px;
+  display: inline-block;
+  padding: 0 9px;
+  border-right: 1px solid #ddd;
+}
+.addr a:last-child {
+  border-right: none;
+}
+.addr > div {
+  margin-bottom: 15px;
+}
+.addr > p {
+  padding-left: 10px;
+}
+.addr > .access {
+  display: table;
+  width: 100%;
+  padding-left: 10px;
+  margin-bottom: 5px;
+}
+.addr > .access > * {
+  display: table-cell;
+  vertical-align: middle;
+}
+.addr > .access > img {
+  width: 79.5px;
+  height: 28px;
+}
+
+/* 버튼 */
+.btnLogin {
+  display: inline-block;
+  height: 45px;
+  padding-left: 30px;
+  background: url(https://m.ibkc.co.kr/mob/res/img/mn_login.png) left 0 top 50%
+    no-repeat;
+  background-size: 17px 18.5px;
+} /* 0910 추가 */
+.btnLogOut {
+  display: inline-block;
+  height: 45px;
+  padding-left: 30px;
+  background: url(https://m.ibkc.co.kr/mob/res/img/mn_logout.png) left 0 top 50%
+    no-repeat;
+  background-size: 20px 20px;
+}
+.btnHome {
+  display: block;
+  width: 40px;
+  height: 45px;
+  text-indent: -9999em;
+  background: url(https://m.ibkc.co.kr/mob/res/img/mn_home.png) center center
+    no-repeat;
+  background-size: 18px 20px;
+}
+.btnCloseMenu {
+  display: block;
+  width: 40px;
+  height: 45px;
+  text-indent: -9999em;
+  background: url(https://m.ibkc.co.kr/mob/res/img/mn_btnClose.png) center
+    center no-repeat;
+  background-size: 20px 20px;
+}
+i.arrw {
+  display: block;
+  padding-right: 15px;
+  background: url(https://m.ibkc.co.kr/mob/res/img/mn_arrw.png) right 0 top 50%
+    no-repeat;
+  background-size: 5px 8.5px;
+}
+
+/* 0912 [type1] 전체메뉴 */
+.allMenu.before > .top {
+  height: 55px;
+} /* 0910 추가 로그인전 */
+.allMenu.before .mWrap {
+  padding-top: 55px;
+} /* 0910 추가 로그인전 */
+.allMenu.before .mnBtnWrap {
+  top: 3px;
+} /* 0910 추가 로그인전 */
+.allMenu {
+  display: none;
+  z-index: 250;
+  position: fixed;
+  width: 90%;
+  height: 100%;
+  top: 0;
+  right: -100%;
+  background: url(https://m.ibkc.co.kr/mob/res/img/menu_bg.png) repeat-y;
+  background-size: 102% 100%;
+  overflow-y: scroll;
+} /* 0913 변경 */
+.allMenu > .top {
+  z-index: 251;
+  position: fixed;
+  border-bottom: 1px solid #dedede;
+  width: 90%;
+  height: 95px;
+  padding: 5px 0 5px 25px;
+  line-height: 1;
+  background: #fff;
+} /* 0917 수정 */
+.allMenu > .top i {
+  font-family: "notokr-medium";
+}
+.allMenu > .top .user {
+  display: inline-block;
+  height: 35px;
+  padding-left: 20px;
+  background: url(https://m.ibkc.co.kr/mob/res/img/mn_login.png) left 0 top 10px
+    no-repeat;
+  background-size: 17px 18.5px;
+} /* 0910 추가*/
+.allMenu > .top .user li {
+  line-height: 1;
+} /* 0910 추가*/
+.allMenu > .top .user li:first-child {
+  height: 32px;
+}
+.allMenu > .top .user li:last-child {
+  position: relative;
+  margin: 7px 0 0 -20px;
+  padding: 5px 0;
+} /* 0918 수정 */
+.allMenu > .top .user li:last-child:before {
+  content: "";
+  position: absolute;
+  left: 25px;
+  top: -5px;
+  display: inline-block; /* border-bottom: 5px solid #f7f7f7; border-left: 5px solid transparent; border-right: 5px solid transparent;*/
+} /* 0918 수정 */
+.allMenu > .top .user li > button {
+  height: 40px;
+  padding: 0 0 0 5px;
+  line-height: 1;
+} /* 0910 추가 */
+.allMenu > .top .date {
+  display: table;
+  margin-top: 8px;
+  font-size: 12px;
+} /* 0918 추가 */
+.allMenu > .top .date dt {
+  display: table-cell;
+  padding-right: 5px;
+} /* 0917 추가 */
+.allMenu > .top .date dd.curDate {
+  display: table-cell;
+} /* 0917 추가 */
+.mnBtnWrap {
+  z-index: 252;
+  position: fixed;
+  top: 0;
+  right: -100%;
+  width: 88px;
+  height: 42px;
+} /* 0910 수정 */
+.mnBtnWrap:after {
+  content: "";
+  display: block;
+  clear: both;
+}
+.mnBtnWrap li {
+  float: left;
+}
+.mnBtnWrap li:after {
+  content: "";
+  display: block;
+  clear: both;
+}
+/* 메뉴 리스트 */
+.mWrap {
+  display: table;
+  width: 100%;
+  height: 100%;
+  padding-top: 95px;
+} /* 0917 수정 */
+.menu {
+  position: relative;
+  max-height: 100%;
+}
+.menu li > a.on {
+  color: #3976cf;
+  font-family: "notokr-medium";
+  background: #fff;
+}
+.menu .menuB,
+.menu .menuG {
+  display: inline-block;
+  width: 34.15%;
+  padding: 22px 0;
+  line-height: 1;
+  font-size: 13px;
+  text-align: center;
+  border-bottom: 1px solid #ebebeb;
+  background: #f7f7f7;
+}
+.menu .menuBB {
+  display: block;
+  line-height: 1;
+  text-align: left;
+  background: url(https://m.ibkc.co.kr/mob/res/img/mn_open.png) right 15px top
+    50% no-repeat;
+  background-size: 13px 13px;
+}
+/* 2Depth Menu List */
+.menu .listWrap {
+  display: none;
+  overflow-y: scroll;
+  position: absolute;
+  left: 34.15%;
+  top: 0;
+  width: 65.27%;
+  height: auto;
+  padding: 20px 15px;
+}
+.menu .listWrap strong {
+  display: block;
+  padding-bottom: 20px;
+  color: #111;
+  font-family: "notokr-medium";
+  font-size: 17px;
+  border-bottom: 1px solid #ebebeb;
+}
+.menu .listWrap > ul > li {
+  border-bottom: 1px solid #ebebeb;
+}
+.menu .listWrap > ul > li.on .menuBB {
+  background: url(https://m.ibkc.co.kr/mob/res/img/mn_close.png) right 15px top
+    50% no-repeat;
+  background-size: 13px 1px;
+  border-bottom: 1px solid #ebebeb;
+}
+.menu .listWrap > ul > li.on .menuBB + ul {
+  display: block;
+}
+.menu .listWrap > ul > li.on a {
+  font-family: "notokr-medium";
+}
+.menu .listWrap ul li > a {
+  display: block;
+  padding: 15px 0;
+  color: #111;
+}
+/* 3Depth Menu List */
+.menu .inlistWrap {
+  display: none;
+  padding-left: 10px;
+}
+.menu .listWrap ul li .inlistWrap li:first-child {
+  padding-top: 15px;
+}
+.menu .listWrap ul li .inlistWrap li:last-child {
+  padding-bottom: 15px;
+}
+.menu .listWrap ul li .inlistWrap li > a {
+  padding: 10px 0;
+  color: #666;
+}
+.menu .listWrap ul li .inlistWrap li > a.on {
+  color: #3976cf;
+  font-family: "notokr-medium";
+  text-decoration: underline;
+}
+/** 0822 여기까지 수정 적용 **/
+.mContentWrap {
+  padding-top: 60px;
+} /* 0907 수정 */
+
+.boxNav {
+  position: fixed;
+  bottom: 0;
+  margin-top: 30px;
+  border-top: 1px solid #ddd;
+  display: table;
+  width: 100%;
+} /* 0817 수정 */
+.boxNav > button {
+  width: 25%;
+  font-size: 11px;
+  height: 55px;
+  color: #666;
+  background: #fff url(https://m.ibkc.co.kr/mob/res/img/iconFoot1.png) center
+    8px no-repeat;
+  background-size: 25px 25px;
+  padding-top: 20px;
+}
+.boxNav > button:nth-child(2) {
+  background: #fff url(https://m.ibkc.co.kr/mob/res/img/iconFoot2.png) center
+    8px no-repeat;
+  background-size: 25px 25px;
+}
+.boxNav > button:nth-child(3) {
+  background: #fff url(https://m.ibkc.co.kr/mob/res/img/iconFoot3.png) center
+    8px no-repeat;
+  background-size: 25px 25px;
+}
+.boxNav > button:nth-child(4) {
+  background: #fff url(https://m.ibkc.co.kr/mob/res/img/iconFoot4.png) center
+    8px no-repeat;
+  background-size: 25px 25px;
+}
+.mnDim {
+  width: 100%;
+  height: 100%;
+  position: fixed;
+  z-index: 150;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background: rgba(0, 0, 0, 0.7);
+  text-indent: -9999em;
+}
+
+.main #contentWrap > div {
+  width: 100%;
+  display: block;
+}
+.main #contents {
+  padding: 0;
+}
+
+.slick-list {
+  padding: 0 40px 0 !important;
+} /* 0907 수정 */
+.boxBX {
+  overflow: hidden;
+  position: relative;
+  padding-bottom: 30px;
+  background: url(https://m.ibkc.co.kr/mob/res/img/bx1.png) center top 0
+    no-repeat;
+  background-size: 100% auto;
+  height: 490px;
+} /* 0907 수정 */
+.boxBX > div > span,
+.boxBX b {
+  font-size: 23px;
+  line-height: 1.3;
+  margin-left: 10px;
+}
+.boxBX > div > span {
+  display: block;
+  color: #111;
+}
+.boxBX b {
+  position: relative;
+}
+.boxBX > div:first-child {
+  padding: 20px 0 0 15px;
+} /* 0906 수정 */
+.center {
+  margin-top: 0;
+} /* 0907 수정 */
+.ea {
+  width: 95%;
+  height: 230px;
+  border-radius: 4px;
+  box-shadow: 7px 5px 20px rgba(0, 0, 0, 0.1);
+  margin: 0 auto;
+  color: #fff;
+  margin-top: 130px;
+  padding: 20px 10px 10px 10px;
+  font-size: 12px;
+  position: relative;
+} /* 0905 수정 */
+.center .ea1 {
+  background: #0073e6;
+} /* 20200902 수정 */
+.center .ea2 {
+  background: #00a5e3;
+} /* 20190220 수정 */
+.center .ea3 {
+  background: #3976cf;
+} /* 20190220 수정 */
+.center .ea4 {
+  background: #00479c;
+} /* 20190220 추가 */
+.ea > p {
+  line-height: 1.6;
+  margin: 0 0 10px 5px;
+} /* 20190220 수정 */
+.ea > h2 {
+  font-size: 22px;
+  margin: 0 0 10px 5px;
+  color: #fff;
+  letter-spacing: -1.5px;
+} /* 20190220 수정 */
+.ea > p,
+.ea > h2 {
+  text-shadow: 0px 1px 0px rgba(0, 0, 0, 0.15);
+}
+.ea p.mH107 {
+  min-height: 107px;
+}
+.ea > div button {
+  width: 100%;
+  height: 40px;
+  line-height: 40px;
+  color: #fff;
+  font-size: 13px;
+  border-radius: 4px;
+}
+.ea1 button {
+  background: #0066cc;
+} /* 20200902 수정 */
+.ea2 button {
+  background: #0092d9;
+} /* 20190220 수정 */
+.ea3 button {
+  background: #3265b3;
+} /* 20190220 수정 */
+.ea4 button {
+  background: #003f8c;
+} /* 20190220 추가 */
+/*.ea1 span {color: #0092d9;}
+.ea2 span {color: #3265b3;}
+.ea3 span {color: #003f8c;}*/ /* 0828 삭제 */
+.sInfo {
+  position: absolute;
+  right: 15px;
+  top: 23px;
+  line-height: 1;
+  font-size: 12px;
+  display: inline-block;
+  padding: 5.5px 20px 1px 13px;
+  border-radius: 100em;
+  color: #fff;
+  border: 1px solid #b3e4f7;
+  background: url(https://m.ibkc.co.kr/mob/res/img/more_icon.png) right 7px top
+    50% no-repeat;
+  background-size: 7px 7px;
+} /* 20190220 수정 */
+.sInfo.n01 {
+  border-color: #b3e4f7;
+} /* 0903 추가 */
+.sInfo.n02 {
+  border-color: #c4d6f1;
+} /* 0903 추가 */
+.sInfo.n03 {
+  border-color: #b3c8e1;
+} /* 0903 추가 */
+.sInfo.n04 {
+  border-color: #acc2dc;
+} /* 20190220 추가 */
+.btnPause,
+.btnPlay {
+  width: 20px;
+  height: 20px; /* margin: -35px 0 0 60%;*/
+  text-indent: -9999px;
+  position: absolute;
+  top: 455px;
+  left: 60%;
+} /* 20190306 수정 */
+.btnPause {
+  background: url(https://m.ibkc.co.kr/mob/res/img/bxStop.png) center center
+    no-repeat;
+  background-size: 20px 20px;
+} /* 0907 수정 */
+.btnPlay {
+  background: url(https://m.ibkc.co.kr/mob/res/img/bxPlay.png) center center
+    no-repeat;
+  background-size: 20px 20px;
+} /* 0907 수정 */
+.slick-dots li {
+  left: -5%;
+}
+.mainNotice {
+  display: table;
+  width: 100%;
+  margin-bottom: 50px;
+}
+.mainNotice > div {
+  display: table-cell;
+  width: 50%;
+}
+
+.boxOnli {
+  background: url(https://m.ibkc.co.kr/mob/res/img/bgOnli.png) center center
+    no-repeat;
+  background-size: 100% 100%;
+  min-height: 400px;
+  padding: 30px 10px;
+} /* 0905 웹 일 경우 */
+.boxOnli.app {
+  background: url(https://m.ibkc.co.kr/mob/res/img/bgOnli3.png) center center
+    no-repeat;
+  background-size: 100% 100%;
+  min-height: 400px;
+  padding: 30px 10px;
+} /* 0905 앱 일 경우 */
+.boxOnli h3 {
+  font-size: 21px;
+  margin: 5px 0 20px;
+} /* 0905 수정 */
+.boxOnli ul {
+  overflow: hidden;
+  width: 100%;
+}
+.boxOnli ul > li {
+  float: left;
+  width: 50%;
+  padding: 3px;
+}
+.boxOnli ul > li > a {
+  display: block;
+  background: #fff url(https://m.ibkc.co.kr/mob/res/img/bgOnli2.png) right
+    bottom no-repeat;
+  background-size: 35px auto;
+  height: 142px;
+  padding: 20px 15px;
+  border-radius: 4px;
+  color: #767676;
+  box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.1);
+  line-height: 1.4;
+  font-size: 12px;
+}
+.boxOnli ul > li > a > b {
+  display: block;
+  font-size: 16px;
+  margin-bottom: 10px;
+  color: #111;
+}
+
+.ulMid > li {
+  border-bottom: 1px solid #ddd;
+  padding: 0 15px;
+}
+.ulMid > li > a {
+  display: block;
+  padding: 10px 0;
+  font-size: 15px;
+  color: #111;
+  line-height: 60px;
+  background: #fff url(https://m.ibkc.co.kr/mob/res/img/iconOnli1.png) right
+    center no-repeat;
+  background-size: 40px 40px;
+}
+.ulMid > li:last-child > a {
+  background: #fff url(https://m.ibkc.co.kr/mob/res/img/iconOnli2.png) right
+    center no-repeat;
+  background-size: 40px 40px;
+}
+
+/* Box */
+.boxRow2 {
+  display: table;
+  width: 100%;
+}
+.boxRow2 > div {
+  display: table-cell;
+}
+
+/* 글자색 */
+.fcGray01 {
+  color: #666 !important;
+} /* 채도가 낮은 회색 */
+.fcGray02 {
+  color: #444 !important;
+} /* 채도가 더 낮은 회색 */
+.fcGray03 {
+  color: #111 !important;
+} /* 채도가 제일 낮은 회색 */
+.fcBlue01 {
+  color: #00489f !important;
+} /* 채도가 낮은 파랑 */
+.fcBlue02 {
+  color: #3d6fc6 !important;
+} /* 채도가 높은 파랑 */
+.fcBlue03 {
+  color: #0090db !important;
+} /* 채도가 더 높은 파랑 */
+.fcRed {
+  color: #e51b00 !important;
+} /* 빨간 */
+.fcRed01 {
+  color: #d92900 !important;
+} /* 채도가 낮은 빨간 */
+.fcWht {
+  color: #fff !important;
+} /* 하얀색 */
+
+/* 배경색 */
+.bgGray {
+  background-color: #f7f7f7 !important;
+} /* bgc1 */
+.bgGray2 {
+  background-color: #ebebeb !important;
+}
+.bgWhite {
+  background-color: #fff !important;
+} /* bgc2 */
+.bgBlue1 {
+  background-color: #3d6fc6 !important;
+}
+.bgBlue2 {
+  background-color: #00a0e0 !important;
+}
+.bgBlue3 {
+  background-color: #00479c !important;
+}
+.bgBlue4 {
+  background-color: #0092d7 !important;
+}
+.bgBlue5 {
+  background-color: #00489f !important;
+}
+.bgBlue6 {
+  background-color: #00a5e3 !important;
+}
+
+/* Button */
+.btnPower,
+.btnMenu {
+  width: 21px;
+  height: 21px;
+}
+.btnPower {
+  background: url(https://m.ibkc.co.kr/mob/res/img/iconPower_on.png) center
+    center no-repeat;
+  background-size: 19px 20px;
+} /* 0829 수정 */
+.btnPower.on {
+  background: url(https://m.ibkc.co.kr/mob/res/img/iconPower_off.png) center
+    center no-repeat;
+  background-size: 19px 20px;
+} /* 0829 추가 */
+.btnMenu {
+  background: url(https://m.ibkc.co.kr/mob/res/img/iconAllmenu.png) center
+    center no-repeat;
+  background-size: 21px 21px;
+}
+
+/* 0831추가  Modal and Loading */
+.modal,
+.loading {
+  width: 100%;
+  height: 100%;
+  position: fixed;
+  z-index: 900;
+  position: fixed;
+  top: 0;
+  left: 0;
+  display: none;
+}
+.loading {
+  text-align: center;
+}
+.loading > div {
+  width: 67px;
+  height: 67px;
+  margin: 0 auto;
+  border-radius: 5px;
+  background: #fff;
+}
+.dim {
+  width: 100%;
+  height: 100%;
+  position: fixed;
+  z-index: 900;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background: rgba(0, 0, 0, 0.7);
+}
+.loading .dim {
+  background: rgba(255, 255, 255, 0.7);
+}
+.modal.type1 {
+  background: #ccc;
+}
+
+.boxModal {
+  width: 300px;
+  max-height: 90%;
+  min-height: 125px;
+  background: #fff;
+  margin: 8% auto;
+  position: relative;
+  z-index: 910;
+  text-align: center;
+  line-height: 1.5;
+  border-radius: 4px;
+  overflow: scroll;
+}
+.boxModal.type1 {
+  height: auto;
+}
+.boxModal > .boxRow2 {
+  border-bottom: 1px solid #e3e3e3;
+}
+.boxModal .tit {
+  min-width: 240px;
+  text-align: center;
+  padding-left: 10%;
+}
+.boxModal > .boxRow2,
+.boxModal.type1 > strong {
+  height: 40px;
+  line-height: 40px;
+  color: #111;
+  font-size: 17px;
+  border-bottom: 1px solid #e3e3e3;
+}
+.boxModal > strong {
+  display: block;
+  margin-bottom: 10px;
+  color: #111;
+  font-size: 17px;
+  border-bottom: 1px solid #e3e3e3;
+}
+.boxModal > p {
+  color: #444;
+}
+.boxModal.type1 > p:first-child {
+  margin-top: 10px;
+}
+.boxModal.type1 > p {
+  margin-bottom: 0;
+  padding-bottom: 10px;
+}
+.boxModal.type1 > span,
+.boxModal .boxImg > span {
+  display: block;
+  padding-bottom: 40px;
+  font-size: 12px;
+}
+.popupBox > span {
+  display: block;
+  margin-bottom: 10px;
+  text-align: left;
+  font-size: 12px;
+}
+.moTit {
+  padding-bottom: 10px;
+  font-family: notokr-medium;
+  font-size: 19px;
+}
+
+.boxModal .popupBox {
+  padding: 10px 15px 20px;
+}
+.boxModal .popupBox > p {
+  margin-bottom: 10px;
+  line-height: 16px;
+  text-align: left;
+  color: #767676;
+  font-family: notokr-regular;
+  font-size: 12px;
+}
+.popupBox .poptit01 {
+  display: inherit;
+  margin-bottom: 10px;
+  color: #111;
+  font-size: 15px;
+  text-align: left;
+}
+.popupBox .poptit02 {
+  display: inherit;
+  margin-bottom: 10px;
+  font-size: 13px;
+  text-align: left;
+}
+
+/*  팝업버튼 */
+.btnModal {
+  display: inline-block;
+  height: 44px;
+  padding: 0 15px;
+  text-align: center;
+  line-height: 44px;
+  color: #999;
+  font-family: notokr-medium;
+  font-size: 17px;
+  font-weight: normal;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  border-top: 1px solid #e3e3e3;
+  background: #f7f7f7;
+  overflow: hidden;
+}
+.btnModal.bdr {
+  border-right: 1px solid #e3e3e3;
+}
+.btnModal.on {
+  color: #3d6fc6;
+}
+
+/* 0920 메인-팝업 */
+.boxModal.type2 > strong {
+  display: block;
+  padding-bottom: 15px;
+  margin: 20px 0 15px;
+  color: #3d6fc6;
+  font-family: "notokr-medium";
+  border-bottom: 1px solid #e3e3e3;
+}
+.boxModal.type2 > p {
+  padding: 5px 15px;
+  margin-bottom: 0;
+  color: #767676;
+  text-align: left;
+}
+.boxModal.type2 > p:last-child {
+  margin-bottom: 20px;
+}
+.open {
+  margin: 10px;
+  border: 1px solid #dadada;
+  border-radius: 0;
+}
+.open > .hd {
+  height: 77px;
+  padding: 20px;
+  line-height: 1.3;
+  text-align: left;
+  background: url(https://m.ibkc.co.kr/mob/res/img/main_pop_bg2.png) right 0 top
+    0 no-repeat;
+  background-size: 38.5px 43.5px;
+}
+.open > .hd > strong {
+  display: block;
+  color: #014d9f;
+  font-family: "notokr-medium";
+  font-size: 18px;
+}
+.open > .hd > span {
+  font-size: 11px;
+}
+.open > .cont {
+  position: relative;
+  padding: 20px 20px 30px;
+  text-align: left;
+  background: #eff8fd;
+}
+.open > .cont:before {
+  content: "";
+  display: inline-block;
+  position: absolute;
+  left: 50%;
+  top: -5px;
+  width: 12px;
+  height: 12px;
+  background: url(https://m.ibkc.co.kr/mob/res/img/main_pop_bg3.png) left 50%
+    top 0 no-repeat;
+  background-size: 12px 11.5px;
+}
+.open > .cont dl dt {
+  color: #111;
+  font-size: 14px;
+}
+.open > .cont dl dt > span {
+  color: #0092d7;
+}
+.open > .cont dl dd {
+  position: relative;
+  padding-left: 7px;
+  margin-left: 20px;
+  font-size: 11px;
+}
+.open > .cont dl dd:before {
+  content: "-";
+  display: inline-block;
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: #666;
+}
+.open > .cont button {
+  height: 30px;
+  line-height: 1;
+  font-size: 12px;
+  border: 1px solid #0695d8;
+  border-radius: 5px;
+  color: #0695d8;
+}
+.open .androidBtn {
+  padding-left: 27px;
+  background: #fff url(https://m.ibkc.co.kr/mob/res/img/android_dw_icon.png)
+    left 22px top 9px no-repeat;
+  background-size: 10px 10.5px;
+}
+.open .iosBtn {
+  padding-left: 30px;
+  background: #fff url(https://m.ibkc.co.kr/mob/res/img/ios_dw_icon.png) left
+    28px top 9px no-repeat;
+  background-size: 12px 10.5px;
+}
+.openImgPop {
+  padding: 15px;
+}
+.boxImg {
+  display: block;
+  margin: 0 auto;
+  position: relative;
+  z-index: 910;
+}
+.boxImg.imgPop > img,
+.openImgPop > img {
+  width: 100%;
+  height: 100%;
+}
+.boxImg.logout {
+  padding-top: 75px;
+  background: url(https://m.ibkc.co.kr/mob/res/img/iconLogout.png) left 50% top
+    0 no-repeat;
+  background-size: 53px 53px;
+}
+.boxImg.loading img {
+  width: 67px;
+  height: 67px;
+}
+.boxImg.delay {
+  padding-top: 75px;
+  background: url(https://m.ibkc.co.kr/mob/res/img/iconDelay.png) left 50% top 0
+    no-repeat;
+  background-size: 53px 53px;
+}
+.boxImg.warning {
+  padding-top: 75px;
+  background: url(https://m.ibkc.co.kr/mob/res/img/warning.png) left 50% top 0
+    no-repeat;
+  background-size: 53px 53px;
+}
+.boxImg.complete {
+  padding-top: 75px;
+  background: url(https://m.ibkc.co.kr/mob/res/img/check4.png) left 50% top 0
+    no-repeat;
+  background-size: 54px 54px;
+}
+
+/* Popup */
+.popUp {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  z-index: 900;
+  top: 0;
+  left: 0;
+  display: none;
+  background: #fff;
+  padding: 52px 0 85px;
+}
+.headerPop {
+  width: 100%;
+  height: 52px;
+  line-height: 52px;
+  position: fixed;
+  left: 0;
+  top: 0;
+  background: #0090db;
+  color: #fff;
+  font-family: notokr-medium;
+  padding: 0 15px;
+  font-size: 18px;
+  z-index: 900;
+}
+.headerPop h1 {
+  color: #fff;
+}
+.footerPop {
+  -webkit-overflow-scrolling: touch;
+  width: 100%;
+  height: 90px;
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  background: url(https://m.ibkc.co.kr/mob/res/img/footerPop.png) 0 0 repeat-x;
+  padding: 30px 15px 14px;
+  z-index: 2;
+} /* 0820 수정 */
+.contentPop {
+  padding-bottom: 70px;
+  line-height: 1.5;
+  background: #fff;
+}
+.contentPop > div {
+  margin: 0 15px;
+  padding: 25px 0;
+  border-bottom: 1px solid #e8eaeb;
+}
+.contentPop > div:last-child {
+  border-bottom: none;
+}
+.contentPop p,
+.contentPop.txt p {
+  line-height: 20px;
+}
+.contentPop.txt p {
+  margin-bottom: 30px;
+}
+.contentPop div > ul > li:last-child {
+  margin-bottom: 0;
+}
+.contentPop table ul li:last-child p {
+  margin-bottom: 0;
+}
+.contentPop .ul3 p,
+.contentPop .ol2 p {
+  color: #666;
+  font-size: 14px;
+}
+.contentPop2 {
+  padding-bottom: 50px;
+  line-height: 1.5;
+  background: #fff;
+}
+.closePop {
+  position: absolute;
+  right: 17px;
+  top: 17px;
+  background: url(https://m.ibkc.co.kr/mob/res/img/closePop.png) right 0 top 50%
+    no-repeat;
+  background-size: 17px 17px;
+  text-indent: -9999em;
+  display: inline-block;
+  width: 17px;
+  height: 17px;
+}
+
+/* redefind */
+.jconfirm.jconfirm-my-theme .jconfirm-bg {
+  background: rgba(0, 0, 0, 0.7);
+}
+.jconfirm.jconfirm-my-theme .jconfirm-box {
+  text-align: center;
+  margin: 0 auto;
+  width: 300px;
+  padding: 0px;
+  border-radius: 0px;
+}
+.jconfirm.jconfirm-my-theme .jconfirm-box.loading {
+}
+.jconfirm.jconfirm-my-theme .jconfirm-box.loading:before {
+}
+.jconfirm.jconfirm-my-theme .jconfirm-box.loading:after {
+}
+.jconfirm.jconfirm-my-theme .jconfirm-box .jconfirm-closeIcon {
+  background: url(../img/closeModal.png) 0 0 no-repeat;
+  top: 18px;
+  right: 18px;
+  width: 13px;
+  height: 13px;
+  text-indent: -9999px;
+  position: absolute;
+}
+.jconfirm.jconfirm-my-theme .jconfirm-box .jconfirm-title-c {
+  font-size: 17px;
+  font-family: "notokr-medium";
+  font-weight: normal;
+  height: 50px;
+  line-height: 50px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+  padding: 0 20px;
+  color: #111;
+}
+.jconfirm.jconfirm-my-theme .jconfirm-box .jconfirm-content-pane {
+  margin: 40px 0;
+  padding: 0 10px;
+  color: #444;
+}
+.jconfirm.jconfirm-my-theme .jconfirm-box .jconfirm-content {
+  word-break: break-all;
+}
+.jconfirm.jconfirm-my-theme .jconfirm-box .jconfirm-buttons {
+}
+.jconfirm.jconfirm-my-theme .jconfirm-box .jconfirm-buttons button {
+  padding: 0px;
+  margin: 0px;
+  border-radius: 0px;
+  border-right: 1px solid #e3e3e3;
+  float: left;
+  text-align: center;
+  line-height: 40px;
+  height: 40px;
+  display: inline-block;
+  background: #fff;
+  color: #999;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  border-top: 1px solid #e3e3e3;
+  font-family: "notokr-medium";
+  font-weight: normal;
+  width: 50%;
+}
+.jconfirm.jconfirm-my-theme .jconfirm-box .jconfirm-buttons button:last-child {
+  border-right: none;
+}
+.jconfirm.jconfirm-my-theme .jconfirm-box .jconfirm-buttons button:only-child {
+  width: 100%;
+}
+.jconfirm.jconfirm-my-theme .jconfirm-box .jconfirm-buttons button.on {
+  color: #00489f;
+}
+
+/* 0817 메인 커튼배너 */
+.mPop {
+  padding: 30px 15px 10px;
+  background: url(https://m.ibkc.co.kr/mob/res/img/main_pop_bg.png) right 0 top
+    0 no-repeat;
+  background-size: 53px 39.5px;
+}
+.mPop img {
+  width: 100%;
+  height: 100%;
+}
+.mPop > strong {
+  color: #fff;
+  font-size: 17px;
+  font-family: "notokr-medium";
+}
+.mPop p {
+  margin-top: 15px;
+  color: #d2dbef;
+  font-size: 12px;
+}
+.mPop .m_today_close {
+  padding-left: 30px;
+  color: #fff;
+  font-size: 12px;
+  background: url(https://m.ibkc.co.kr/mob/res/img/today_close.png) left 0 top
+    50% no-repeat;
+  background-size: 20px;
+}
+.mPop .m_close {
+  width: 15px;
+  padding: 0 0 15px;
+  text-indent: -9999em;
+  background: url(https://m.ibkc.co.kr/mob/res/img/closePop.png) left 0 top 50%
+    no-repeat;
+  background-size: 15px;
+}
+
+/* Common */
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin-bottom: 15px;
+  line-height: 1.2;
+  color: #111;
+  font-family: notokr-medium;
+}
+
+/* 배경색 */
+.bgGray {
+  background-color: #f7f7f7 !important;
+} /* bgc1 */
+.bgGray2 {
+  background-color: #ebebeb !important;
+}
+.bgWhite {
+  background-color: #fff !important;
+} /* bgc2 */
+.bgBlue1 {
+  background-color: #3d6fc6 !important;
+}
+.bgBlue2 {
+  background-color: #00a0e0 !important;
+}
+.bgBlue3 {
+  background-color: #00479c !important;
+}
+.bgBlue4 {
+  background-color: #0092d7 !important;
+}
+.bgBlue5 {
+  background-color: #00489f !important;
+}
+.bgBlue6 {
+  background-color: #00a5e3 !important;
+} /* 0817 추가 */
+
+.mt0 {
+  margin-top: 0px !important;
+}
+.mt5 {
+  margin-top: 5px !important;
+}
+.mt10 {
+  margin-top: 10px !important;
+}
+.mt15 {
+  margin-top: 15px !important;
+}
+.mt20 {
+  margin-top: 20px !important;
+}
+.mt25 {
+  margin-top: 25px !important;
+}
+.mt30 {
+  margin-top: 30px !important;
+}
+.mt35 {
+  margin-top: 35px !important;
+}
+.mt40 {
+  margin-top: 40px !important;
+}
+.mt45 {
+  margin-top: 45px !important;
+}
+.mt50 {
+  margin-top: 50px !important;
+}
+.mt100 {
+  margin-top: 100px !important;
+}
+
+.mb0 {
+  margin-bottom: 0px !important;
+}
+.mb5 {
+  margin-bottom: 5px !important;
+}
+.mb10 {
+  margin-bottom: 10px !important;
+}
+.mb15 {
+  margin-bottom: 15px !important;
+}
+.mb20 {
+  margin-bottom: 20px !important;
+}
+.mb25 {
+  margin-bottom: 25px !important;
+}
+.mb30 {
+  margin-bottom: 30px !important;
+}
+.mb40 {
+  margin-bottom: 40px !important;
+}
+.mb50 {
+  margin-bottom: 50px !important;
+}
+
+.ml0 {
+  margin-left: 0 !important;
+}
+.ml5 {
+  margin-left: 5px !important;
+}
+.ml7 {
+  margin-left: 7px !important;
+}
+.ml10 {
+  margin-left: 10px !important;
+}
+.ml20 {
+  margin-left: 20px !important;
+}
+
+.mr5 {
+  margin-right: 5px !important;
+}
+.mr20 {
+  margin-right: 20px !important;
+}
+
+.pd0 {
+  padding: 0 !important;
+}
+.pdRL10 {
+  padding: 0 10px !important;
+}
+.pdRL15 {
+  padding: 0 15px !important;
+} /* 0920 추가 */
+
+.pr5 {
+  padding-right: 5px !important;
+}
+.pr10 {
+  padding-right: 10px !important;
+}
+.pr15 {
+  padding-right: 15px !important;
+}
+
+.pl5 {
+  padding-left: 5px !important;
+}
+.pl10 {
+  padding-left: 10px !important;
+}
+.pl15 {
+  padding-left: 15px !important;
+}
+
+.pt0 {
+  padding-top: 0px !important;
+}
+.pt3 {
+  padding-top: 3px !important;
+}
+.pt5 {
+  padding-top: 5px !important;
+}
+.pt10 {
+  padding-top: 10px !important;
+}
+.pt15 {
+  padding-top: 15px !important;
+}
+.pt20 {
+  padding-top: 20px !important;
+}
+.pt30 {
+  padding-top: 30px !important;
+}
+.pt40 {
+  padding-top: 40px !important;
+}
+.pt50 {
+  padding-top: 50px !important;
+}
+
+.pb0 {
+  padding-bottom: 0 !important;
+}
+.pb5 {
+  padding-bottom: 5px !important;
+}
+.pb10 {
+  padding-bottom: 10px !important;
+}
+.pb15 {
+  padding-bottom: 15px !important;
+}
+.pb20 {
+  padding-bottom: 20px !important;
+}
+.pb25 {
+  padding-bottom: 25px !important;
+}
+.pb30 {
+  padding-bottom: 30px !important;
+}
+.pb40 {
+  padding-bottom: 40px !important;
+}
+.pb50 {
+  padding-bottom: 50px !important;
+}
+
+.w10p {
+  width: 10% !important;
+}
+.w15p {
+  width: 15% !important;
+}
+.w20p {
+  width: 20% !important;
+}
+.w25p {
+  width: 25% !important;
+}
+.w30p {
+  width: 30% !important;
+}
+.w35p {
+  width: 35% !important;
+}
+.w40p {
+  width: 40% !important;
+}
+.w45p {
+  width: 45% !important;
+}
+.w50p {
+  width: 50% !important;
+}
+.w55p {
+  width: 55% !important;
+}
+.w60p {
+  width: 60% !important;
+}
+.w65p {
+  width: 65% !important;
+}
+.w70p {
+  width: 70% !important;
+}
+.w75p {
+  width: 75% !important;
+}
+.w80p {
+  width: 80% !important;
+}
+.w85p {
+  width: 85% !important;
+}
+.w90p {
+  width: 90% !important;
+}
+.w95p {
+  width: 95% !important;
+}
+.w100p {
+  width: 100% !important;
+}
+.h100p {
+  height: 100% !important;
+}
+
+.fz11 {
+  font-size: 11px !important;
+}
+.fz12 {
+  font-size: 12px !important;
+}
+.fz13 {
+  font-size: 13px !important;
+}
+.fz14 {
+  font-size: 14px !important;
+}
+.fz15 {
+  font-size: 15px !important;
+}
+.fz16 {
+  font-size: 16px !important;
+}
+.fz18 {
+  font-size: 18px !important;
+}
+.fz20 {
+  font-size: 20px !important;
+}
+
+.tal {
+  text-align: left !important;
+}
+.tar {
+  text-align: right !important;
+}
+.tac,
+.dataTables_empty {
+  text-align: center !important;
+}
+
+.vat {
+  vertical-align: top;
+}
+.vam {
+  vertical-align: middle;
+}
+.vab {
+  vertical-align: bottom;
+}
+
+.clear {
+  clear: both;
+  content: "";
+  display: block;
+}
+.hide {
+  display: none !important;
+}
+.show {
+  display: block;
+}
+.noWrap {
+  white-space: nowrap;
+}
+.vertical {
+  vertical-align: middle;
+}
+.underline {
+  text-decoration: underline;
+}
+.ovh {
+  overflow: hidden;
+}
+
+b,
+.bold {
+  font-family: "notokr-medium";
+  font-weight: normal;
+}
+
+/* Z-index 관리 
+10 header
+100 LNB
+200 GNB
+250 전체메뉴
+300 일반팝업
+400 모달팝업
+500 로딩바
+*/
