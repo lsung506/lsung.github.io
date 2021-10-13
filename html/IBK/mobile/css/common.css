@@ -41,8 +41,9 @@
 .header.shadow{background:#fff;box-shadow: 1px 1px 5px 2px rgba(0, 0, 0, 0.08)}
 
 .boxOnli ul > li > a{
+    position: relative;
     display: block;
-    background: #fff url("../img/iconArrow2.png") 79px 121px no-repeat;
+    background:#fff;
     background-size: 52px auto;
     height: 142px;
     padding: 20px 15px;
@@ -52,3 +53,5 @@
     line-height: 1.4;
     font-size: 12px;
 }
+/*추가*/
+.boxOnli ul > li > a:after{position:absolute;content:"";background:url("../img/iconArrow2.png") no-repeat;width:52px;height:7px;right:15px;bottom:15px;background-size:52px}
