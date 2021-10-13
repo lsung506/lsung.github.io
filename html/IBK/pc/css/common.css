@@ -65,6 +65,7 @@ header.action .headerLink a{color:#111}
 header.action .headerLink > div.btn{border:1px solid #ebebeb}
 
 header.action .nav li.hamNav a{background:url("../img/navB.png") no-repeat}
+header.action .nav li.hamNav.on a{background:url("../img/iconX.png") no-repeat;width:18px;height:18px}
 
 header.action .nav{background:#f5f5f5}
 header.action .nav .bg{background:#fff}

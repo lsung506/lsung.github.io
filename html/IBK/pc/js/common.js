@@ -119,7 +119,6 @@ $(function(){
         } else if($(".allMenu").is(":visible")) {
             $(".allMenu").slideUp("slow", function(){
                 $("header").removeClass("action");
-
              });
             }
     	}
