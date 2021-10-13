@@ -16,7 +16,7 @@
 #mainContent ul li .tit:after{clear:both;display:block;content:""}
 #mainContent ul li strong{font-size:21px;float:left}
 #mainContent ul li span{font-size:10px;float:right;display:block;width:52px;line-height:21px;background:url("../img/iconArrow1.png") 0px 13px no-repeat;background-size:52px}
-#mainContent ul li p{font-size:12px;line-height:1.5;margin-top:32px}
+#mainContent ul li p{font-size:12px;line-height:1.5;margin-top:32px;word-wrap:keep-all}
 #mainContent ul li .boxBtn{position:absolute;width:calc(100% - 58px);bottom:8px}
 #mainContent ul li .boxBtn:after{clear:both;display:block;content:""}
 #mainContent ul li .boxBtn a{float:left;display:block;color:#fff;font-size:12px;height:40px;line-height:40px;width:calc(50% - 5px);text-align:center;margin:0 10px 10px 0}
