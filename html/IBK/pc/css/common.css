@@ -59,6 +59,7 @@ header .nav .depth2 div{margin:0 auto;width:1140px}
 header .nav .depth2.productdepth li:nth-child(1){width:100%}
 header .nav .depth2.productdepth li:nth-child(4),header .nav .depth2.productdepth li:nth-child(7){width:320px}
 header .nav .depth2.productdepth li:nth-child(8){margin-right:68px}
+header .nav .depth2.productdepth li:nth-child(8) a{font-weight:700}
 header .nav .depth2.productdepth li:last-child{margin-right:0}
 
 header .navbg{display:none}
@@ -225,6 +226,7 @@ header.action .navbg{position:fixed;display:block;width:100%;height:100%;top:0;b
 .boxBottom > div:first-child > ul > li:nth-child(3),.boxBottom > div:first-child > ul > li:nth-child(4){border-bottom:none}
 .boxBottom > div:last-child{padding:33px 49px 0}
 
+.allMenu>div>ul>li>div>p>b{font-family:'notokr-medium'}
 
 
 
