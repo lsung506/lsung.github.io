@@ -1,0 +1,12 @@
+@charset "utf-8";
+
+.header{background:transparent}
+#mainContent{padding:215px 15px 102px;}
+#mainContent.bn1{background:url("../img/main01.jpg") no-repeat 50% 0;background-size:cover}
+#mainContent h2{font-size:28px;color:#0d62d7}
+#mainContent b{font-size:42px;color:#064baa;font-weight:bold}
+#mainContent ul li{color:#fff}
+#mainContent ul li strong{font-size:42px}
+#mainContent ul li span{font-size:20px}
+#mainContent ul li p{font-size:23px}
+#mainContent ul li a{color:#fff}
