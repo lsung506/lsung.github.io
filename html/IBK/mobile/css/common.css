@@ -2,28 +2,31 @@
 
 .header{background:transparent}
 #mainContent{padding:107px 0 0;background:url("../img/main01.jpg") no-repeat 50% 0;background-size:cover}
-#mainContent.bn1{background:url("../img/main01.jpg") no-repeat 50% 0;background-size:cover}
-#mainContent.bn2{background:url("../img/main02.jpg") no-repeat 50% 0;background-size:cover}
-#mainContent.bn3{background:url("../img/main03.jpg") no-repeat 50% 0;background-size:cover}
-#mainContent.bn4{background:url("../img/main04.jpg") no-repeat 50% 0;background-size:cover}
+#mainContent.bn1{background:url("../img/main01.jpg") no-repeat 50% 0;background-size:cover;animation:scale 3s forwards;-webkit-transition:background .5s ease-out;-moz-transition:background .5s ease-out;-o-transition:background .5s ease-out;transition:background .5s ease-out}
+#mainContent.bn2{background:url("../img/main02.jpg") no-repeat 50% 0;background-size:cover;animation:scale 3s forwards;-webkit-transition:background .5s ease-out;-moz-transition:background .5s ease-out;-o-transition:background .5s ease-out;transition:background .5s ease-out}
+#mainContent.bn3{background:url("../img/main03.jpg") no-repeat 50% 0;background-size:cover;animation:scale 3s forwards;-webkit-transition:background .5s ease-out;-moz-transition:background .5s ease-out;-o-transition:background .5s ease-out;transition:background .5s ease-out}
+#mainContent.bn4{background:url("../img/main04.jpg") no-repeat 50% 0;background-size:cover;animation:scale 3s forwards;-webkit-transition:background .5s ease-out;-moz-transition:background .5s ease-out;-o-transition:background .5s ease-out;transition:background .5s ease-out}
 #mainContent h2{padding:0 15px;font-size:14px;color:#0d62d7}
 #mainContent b{padding:0 15px;font-size:21px;color:#064baa;font-weight:bold}
-#mainContent ul li{color:#fff;width:calc(100% - 30px);border-radius:5px;min-height:235px;padding:30px 33px 24px 25px}
+#mainContent ul li{position:relative;color:#fff;width:calc(100% - 30px);border-radius:5px;min-height:235px;padding:30px 33px 24px 25px}
 #mainContent ul li#bn1{background:#00a5e3}
 #mainContent ul li#bn2{background:#004fbd}
 #mainContent ul li#bn3{background:#004798}
 #mainContent ul li#bn4{background:#3976cf}
-#mainContent ul li strong{font-size:21px}
-#mainContent ul li span{font-size:12px}
+#mainContent ul li .tit:after{clear:both;display:block;content:""}
+#mainContent ul li strong{font-size:21px;float:left}
+#mainContent ul li span{font-size:12px;float:right}
 #mainContent ul li p{font-size:12px}
-#mainContent ul li .boxBtn{width:100%}
+#mainContent ul li .boxBtn{position:absolute;width:calc(100% - 58px);bottom:9px}
 #mainContent ul li .boxBtn:after{clear:both;display:block;content:""}
-#mainContent ul li .boxBtn a{float:left;display:block;color:#fff;height:40px;line-height:40px;width:calc(50% - 5px);text-align:center;margin:0 10px 10px 0}
+#mainContent ul li .boxBtn a{float:left;display:block;color:#fff;font-size:12px;height:40px;line-height:40px;width:calc(50% - 5px);text-align:center;margin:0 10px 10px 0}
 #mainContent ul li .boxBtn a:nth-child(2n){margin-right:0}
 #mainContent ul li#bn1 .boxBtn a{background:#0094cb}
 #mainContent ul li#bn2 .boxBtn a{background:#05449b}
+#mainContent ul li#bn2 .boxBtn a:last-child{width:100%}
 #mainContent ul li#bn3 .boxBtn a{background:#074183}
 #mainContent ul li#bn4 .boxBtn a{background:#356bba}
+
 
 
 /*slide*/
