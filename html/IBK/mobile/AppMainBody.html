@@ -17,10 +17,7 @@
   <style> body>div:first-child, body>div:first-child>div:first-child{ height : 100%; }</style>
 
   <!--추가-->
-  <link
-      rel="stylesheet"
-      href="https://unpkg.com/swiper/swiper-bundle.min.css"
-    />
+  <link rel="stylesheet" type="text/css" href="./css/swiper.css"/>
   <link rel="stylesheet" type="text/css" href="./css/common.css">
 
   <script type="text/javascript">
@@ -114,6 +111,7 @@
 						</div>
 					</li>
 				</ul>
+				<div class="swiper-pagination"></div>
 			</div>
 		</div>
 	
@@ -189,7 +187,7 @@
   <script type="text/javascript" src="https://m.ibkc.co.kr/mob/res/js/mob.ui.js"></script>
   <script type="text/javascript" src="https://m.ibkc.co.kr/mob/res/js/mob.util.js"></script>
   <!--<script type="text/javascript" src="https://m.ibkc.co.kr/mob/res/js/slick.js"></script>-->
-  <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+  <script src="./js/swiper.min.js"></script>
   <script>
 	  var swiper = new Swiper(".mySwiper", {
         slidesPerView: "auto",
@@ -197,11 +195,19 @@
         boolean: false,
 		loop:true,
         loopAdditionalSlides: 1,
+		slidesOffsetBefore: 45,
 		pagination: {
           el: ".swiper-pagination",
-          clickable: true
-        }
-      });
+          clickable: true			  
+		  },
+		on: {
+    		activeIndexChange: function () {
+				var id_check= $('.swiper-slide').eq(this.realIndex).attr("id");
+        		$("#mainContent").removeClass();
+        		$("#mainContent").addClass(id_check);
+    		}
+  		}
+       });
   </script>
 </body>
 </html>
