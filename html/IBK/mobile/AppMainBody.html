@@ -68,8 +68,8 @@
 							일시적 유동성 어려움을 겪는 중소기업을 지원
 						</p>
 						<div class="boxBtn">
-							<a href="#n">기업금융</a>
-							<a href="#n">중소기업대출</a>
+							<a href="#n" tabIndex="-1">기업금융</a>
+							<a href="#n" tabIndex="-1">중소기업대출</a>
 						</div>
 					</li>
 					<li id="bn2" class="swiper-slide">
@@ -82,9 +82,9 @@
 							사업구조 지배구조를 개선하여 기업 가치 향상 및 투자 수익 추구
 						</p>
 						<div class="boxBtn">
-							<a href="#n">신기술투자</a>
-							<a href="#n">메자닌투자</a>
-							<a href="#n">PEF <i>(private Equity Fund)</i></a>
+							<a href="#n" tabIndex="-1">신기술투자</a>
+							<a href="#n" tabIndex="-1">메자닌투자</a>
+							<a href="#n" tabIndex="-1">PEF <i>(private Equity Fund)</i></a>
 						</div>
 					</li>
 					<li id="bn3" class="swiper-slide">
@@ -98,8 +98,8 @@
 							이를 분할하여 상환하는 금융상품
 						</p>
 						<div class="boxBtn">
-							<a href="#n">할부금융</a>
-							<a href="#n">리스금융</a>
+							<a href="#n" tabIndex="-1">할부금융</a>
+							<a href="#n" tabIndex="-1">리스금융</a>
 						</div>
 					</li>
 					<li id="bn4" class="swiper-slide">
@@ -112,10 +112,10 @@
 							설계된 금융상품
 						</p>
 						<div class="boxBtn">
-							<a href="#n">스탁론</a>
-							<a href="#n">메디칼론</a>
-							<a href="#n">직장인신용대출</a>
-							<a href="#n">비대면팩토링</a>
+							<a href="#n" tabIndex="-1">스탁론</a>
+							<a href="#n" tabIndex="-1">메디칼론</a>
+							<a href="#n" tabIndex="-1">직장인신용대출</a>
+							<a href="#n" tabIndex="-1">비대면팩토링</a>
 						</div>
 					</li>
 				</ul>
@@ -194,8 +194,6 @@
   <script type="text/javascript" src="https://m.ibkc.co.kr/mob/res/js/msg.const.js"></script>
   <script type="text/javascript" src="https://m.ibkc.co.kr/mob/res/js/mob.ui.js"></script>
   <script type="text/javascript" src="https://m.ibkc.co.kr/mob/res/js/mob.util.js"></script>
-  <!--<script type="text/javascript" src="https://m.ibkc.co.kr/mob/res/js/slick.js"></script>-->
-  <script src="./js/swiper.min.js"></script>
   <script>
 	  var swiper = new Swiper(".mySwiper", {
         slidesPerView: "auto",
@@ -212,14 +210,19 @@
           el: ".swiper-pagination",
           clickable: true			  
 		  },
-		on: {
-    		activeIndexChange: function () {
-				var id_check= $('.swiper-slide').eq(this.realIndex).attr("id");
+		on: {	
+			slideChange: function () {	
+				var id_check = $('.swiper-slide').eq(this.realIndex).attr("id");
         		$("#mainContent").removeClass();
-        		$("#mainContent").addClass(id_check);
-    		}
+        		$("#mainContent").addClass(id_check);			
+    		} 		
   		}
        });
+	   swiper.on('transitionEnd', function() { 
+			$(".boxBtn a").attr("tabindex", -1);
+			$(".swiper-slide-active .boxBtn a").attr("tabindex", 0);	
+	   });
+
   </script>
 </body>
 </html>
