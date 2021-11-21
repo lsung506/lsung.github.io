@@ -1,0 +1,75 @@
+@charset "utf-8";
+html,body,div,p,img,span,a,em,strong,pre,h1,h2,h3,h4,h5,h6,ul,ol,li,dl,dt,dd,table,tbody,thead,tfoot,tr,th,td,form,fieldset,legend,caption,input,textarea,button,select,object,video,iframe,section,article,figure,header,footer,main,aside{word-break:keep-all;box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:hidden;font-family:'Montserrat','Noto Sans KR','AppleSDGothicNeo-Light','Roboto','Malgun Gothic','dotum','Helvetica Neue',Arial,'sans-serif';font-size:16px;line-height:1.6;color:#222;height:100%}
+table{border-spacing:0;border-collapse:collapse}
+input,select,textarea,pre{border:0;font-family:'Montserrat','Noto Sans KR','AppleSDGothicNeo-Light','Roboto','Malgun Gothic','dotum','Helvetica Neue',Arial,'sans-serif'}
+img,fieldset,button{border:0}
+ul,ol{list-style:none}
+em,address,i,var,dfn{font-style:normal}
+a,ins{text-decoration:none;color:#222}
+hr{display:none}
+legend,caption,.blind{position:absolute;top:-9999px;font-size:0;line-height:0}
+input,select,textarea{font-size:14px;-webkit-appearance:none;-moz-appearance:none;appearance:none}
+select::-ms-expand{display:none}
+input:-ms-input-placeholder,textarea:-ms-input-placeholder{color:#aeaeae !important} /* for IE */
+input::-ms-input-placeholder,textarea::-ms-input-placeholder{color:#aeaeae} /* for Edge */
+input::placeholder,textarea::placeholder{color:#aeaeae} /* for chrome */
+
+.wrap{position:relative;width:100%;height:100%}
+
+.header{position:fixed;top:0;left:0;width:100%;height:101px;border-bottom:2px solid #999}
+.header h1{width:148px;height:20px;margin:40px 0 0 50px}
+.header h1 a{position:relative;display:block;width:100%;height:100%}
+.header h1 a img{position:absolute;top:0}
+.header .nav{position:fixed;width:101px;height:100%;border-left:2px solid #999;top:0;right:0}
+.header .nav a.menu{position:relative;z-index:9999;display:block;margin:28px 0 0 30px}
+.header .nav span.scriptIcon{position:fixed;right:30px;bottom:31px}
+.header .nav .menuBox{position:fixed;z-index:999;width:100%;height:100%;left:0;top:0;background-color:#000;background-color:rgba( 0, 0, 0, 0.5 );transform:translateY(-100%)}
+.header .nav .menuBox ul{height:100%}
+.header .nav .menuBox ul:after{display:block;content:"";clear:both}
+.header .nav .menuBox li{float:left;display:table;height:100%;width:25%}
+.header .nav .menuBox li:nth-of-type(1){background-color: #29363B}
+.header .nav .menuBox li:nth-of-type(2){background-color: #EA495F}
+.header .nav .menuBox li:nth-of-type(3){background-color: #F4837D}
+.header .nav .menuBox li:nth-of-type(4){background-color: #FDCEA9}
+.header .nav .menuBox li a{display:table-cell;vertical-align:middle;text-align:center;}
+
+.header .nav .menuBox.overlay-slide-down {transition: all .4s ease-in-out;transform: translateY(0)}
+.header .nav .menuBox.overlay-slide-up {transition: all .8s ease-in-out;transform: translateY(-100%)}
+
+.slide-in-nav-item{animation:slide-in-nav-item 0.4s linear 1 .2s both}
+
+.header .nav .menuBox li:nth-of-type(1).action{animation:slide-in-nav-item 0.4s linear 1 .4s both}
+.header .nav .menuBox li:nth-of-type(2).action{animation:slide-in-nav-item 0.4s linear 1 .6s both}
+.header .nav .menuBox li:nth-of-type(3).action{animation:slide-in-nav-item 0.4s linear 1 .8s both}
+.header .nav .menuBox li:nth-of-type(4).action{animation:slide-in-nav-item 0.4s linear 1 1s both}
+
+.header .nav .menuBox li:nth-of-type(1).reverse{animation:slide-in-nav-item-reverse .3s linear 1 .4s both}
+.header .nav .menuBox li:nth-of-type(2).reverse{animation:slide-in-nav-item-reverse .3s linear 1 .3s both}
+.header .nav .menuBox li:nth-of-type(3).reverse{animation:slide-in-nav-item-reverse .3s linear 1 .2s both}
+.header .nav .menuBox li:nth-of-type(4).reverse{animation:slide-in-nav-item-reverse .3s linear 1 both}
+
+@keyframes slide-in-nav-item {
+  from {
+    -webkit-transform: translateY(-100%);
+    transform: translateY(-100%)
+  }
+  to {
+    -webkit-transform: translateY(0);
+    transform: translateY(0)
+  }
+}
+
+@keyframes slide-in-nav-item-reverse {
+  from {
+    -webkit-transform: translateY(0);
+    transform: translateY(0)
+  }
+  to {
+    -webkit-transform: translateY(-100%);
+    transform: translateY(-100%)
+  }
+}
+
+
+.content{display:block;background:url("../img/test.jpg") no-repeat 50% 0;background-size:cover;width:100%;height:100%}
