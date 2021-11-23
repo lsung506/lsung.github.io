@@ -15,5 +15,5 @@ $(function(){
           overlay_navigation.removeClass('overlay-slide-down').addClass('overlay-slide-up')
           nav_item_1.removeClass('action').addClass('reverse');
         }
-      })
+      });
 });

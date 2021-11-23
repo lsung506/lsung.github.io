@@ -23,6 +23,7 @@
 		<meta property="og:title" content="AMPEL"/>
 		<meta property="og:description" content="AMPEL"/>
 
+		<link rel="stylesheet" href="./css/swiper.css">
 		<link rel="stylesheet" href="./css/common.css">
 	</head>
 	<body>
@@ -46,13 +47,52 @@
 				</div>
 			</div>
 
-			<div class="content">
-				<div></div>
+			<div class="mainContent swiper-container">
+				<div class="swiper-wrapper">
+					<div class="swiper-slide mainTop">
+						<video playsinline="" autoplay="" muted="" loop="" poster="" id="bgvid">
+							<source src="./img/main.mp4" type="video/webm">
+						</video>
+					</div>
+					<div class="swiper-slide mainBottom">
+						<ul>
+							<li><div><strong>IT BUSINESS</strong><p>IT 아웃소싱 사업 및 SI 구축<br/>금융권 SI/SM</p></div></li>
+							<li><div><strong>TRADE BUSINESS</strong><p>플라스틱 원재료 ABS, PP 등<br/>해외수출 및 납품</p></div></li>
+							<li><div><strong>R&D BUSINESS</strong><p>국가환경 산업으로 장난감 수거기<br/>‘장난곰’ 개발 및 연구</p></div></li>
+						</ul>
+					</div>
+				</div>
 			</div>
 
 		</div>
 		
 		<script src="./js/jquery-1.12.4.min.js"></script>
 		<script src="./js/common.js"></script>
+		<script src="./js/swiper-bundle.min.js"></script>
+		<script>
+			var swiper = new Swiper('.swiper-container', {
+    			speed: 500,
+  			  	direction: 'vertical',
+  			  	mousewheel: true,
+  			  	on: {
+	  			    reachEnd: function () {
+  			      	swiper.mousewheel.disable();
+  			    	}
+  			  	}
+  			});
+  			window.addEventListener('wheel', function (event) {
+  			  	if (event.deltaY < 0) {
+	  			    swiper.mousewheel.enable();						
+  			  	} else if (event.deltaY > 0) {		
+					$(".mainBottom").addClass("active");
+					var div_top = $('.mainTop').offset().top;
+   					if (div_top == 0){
+						$(".mainBottom").removeClass("active");
+					}			
+  			  	}
+  			});		  	
+			
+   			
+		</script>
 	</body>
 </html>

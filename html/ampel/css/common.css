@@ -17,7 +17,7 @@ input::placeholder,textarea::placeholder{color:#aeaeae} /* for chrome */
 
 .wrap{position:relative;width:100%;height:100%}
 
-.header{position:fixed;top:0;left:0;width:100%;height:101px;border-bottom:2px solid #999}
+.header{position:fixed;z-index:100;top:0;left:0;width:100%;height:101px;border-bottom:2px solid #999}
 .header h1{width:148px;height:20px;margin:40px 0 0 50px}
 .header h1 a{position:relative;display:block;width:100%;height:100%}
 .header h1 a img{position:absolute;top:0}
@@ -28,14 +28,14 @@ input::placeholder,textarea::placeholder{color:#aeaeae} /* for chrome */
 .header .nav .menuBox ul{height:100%}
 .header .nav .menuBox ul:after{display:block;content:"";clear:both}
 .header .nav .menuBox li{float:left;display:table;height:100%;width:25%}
-.header .nav .menuBox li:nth-of-type(1){background-color: #29363B}
-.header .nav .menuBox li:nth-of-type(2){background-color: #EA495F}
-.header .nav .menuBox li:nth-of-type(3){background-color: #F4837D}
-.header .nav .menuBox li:nth-of-type(4){background-color: #FDCEA9}
+.header .nav .menuBox li:nth-of-type(1){background-color:#29363B}
+.header .nav .menuBox li:nth-of-type(2){background-color:#EA495F}
+.header .nav .menuBox li:nth-of-type(3){background-color:#F4837D}
+.header .nav .menuBox li:nth-of-type(4){background-color:#FDCEA9}
 .header .nav .menuBox li a{display:table-cell;vertical-align:middle;text-align:center;}
 
-.header .nav .menuBox.overlay-slide-down {transition: all .4s ease-in-out;transform: translateY(0)}
-.header .nav .menuBox.overlay-slide-up {transition: all .8s ease-in-out;transform: translateY(-100%)}
+.header .nav .menuBox.overlay-slide-down {transition:all .4s ease-in-out;transform:translateY(0)}
+.header .nav .menuBox.overlay-slide-up {transition:all .8s ease-in-out;transform:translateY(-100%)}
 
 .slide-in-nav-item{animation:slide-in-nav-item 0.4s linear 1 .2s both}
 
@@ -51,25 +51,38 @@ input::placeholder,textarea::placeholder{color:#aeaeae} /* for chrome */
 
 @keyframes slide-in-nav-item {
   from {
-    -webkit-transform: translateY(-100%);
-    transform: translateY(-100%)
+    -webkit-transform:translateY(-100%);
+    transform:translateY(-100%)
   }
   to {
-    -webkit-transform: translateY(0);
-    transform: translateY(0)
+    -webkit-transform:translateY(0);
+    transform:translateY(0)
   }
 }
 
 @keyframes slide-in-nav-item-reverse {
   from {
-    -webkit-transform: translateY(0);
-    transform: translateY(0)
+    -webkit-transform:translateY(0);
+    transform:translateY(0)
   }
   to {
-    -webkit-transform: translateY(-100%);
-    transform: translateY(-100%)
+    -webkit-transform:translateY(-100%);
+    transform:translateY(-100%)
   }
 }
 
 
-.content{display:block;background:url("../img/test.jpg") no-repeat 50% 0;background-size:cover;width:100%;height:100%}
+video{position:fixed;top:50%;left:50%;min-width:100%;min-height:100%;width:auto;height:auto;z-index:-100;-moz-transform:translateX(-50%) translateY(-50%);-ms-transform:translateX(-50%) translateY(-50%);-webkit-transform:translateX(-50%) translateY(-50%);transform:translateX(-50%) translateY(-50%);background:url('') no-repeat;background-size:cover;-webkit-transition:1s opacity;transition:1s opacity}
+.mainContent{width:100%;height:100%}
+.mainContent .mainBottom ul{width:100%;height:100%}
+.mainContent .mainBottom ul:after{clear:both;display:block;content:""}
+.mainContent .mainBottom ul li{float:left;width:33.3333%;height:100%;display:table}
+.mainContent .mainBottom ul li:nth-child(1){background:url("../img/mainImg1.png") no-repeat}
+.mainContent .mainBottom ul li:nth-child(2){background:url("../img/mainImg2.png") no-repeat}
+.mainContent .mainBottom ul li:nth-child(3){background:url("../img/mainImg3.png") no-repeat}
+.mainContent .mainBottom ul li div{position:relative;display:table-cell;height:100%;text-align:center;vertical-align:bottom;color:#fff;padding-bottom:230px}
+.mainContent .mainBottom ul li div:after { content:""; display:block;}
+.mainContent .mainBottom ul li div:before { content:''; display:block; width:100%; height:100%; position:absolute; top:0; right:0; background-color:#fff; z-index:2}
+.mainContent .mainBottom.active ul li:nth-child(1) div:before{ width:0; transition:width 0.3s; }
+.mainContent .mainBottom.active ul li:nth-child(2) div:before{ width:0; transition:width 0.6s; }
+.mainContent .mainBottom.active ul li:nth-child(3) div:before{ width:0; transition:width 0.9s; }
