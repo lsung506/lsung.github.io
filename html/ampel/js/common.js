@@ -84,10 +84,10 @@ $(function(){
               }	
             });
         });
-    }	  	
+    }	  	/*
     setTimeout(function(){
       $('html, body').scrollTop(0);
-    }, 100);
+    }, 100);*/
     
 
     $(".select").each(function(i) {

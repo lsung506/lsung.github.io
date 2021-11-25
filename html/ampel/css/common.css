@@ -134,16 +134,20 @@ video{position:fixed;top:50%;left:50%;min-width:100%;min-height:100%;width:auto;
 .sub .subContent{position:relative;width:100%}
 .sub .header .nav{border-left:0}
 .sub .aboutContent{position:relative;width:100%;height:100%}
-.sub .aboutContent.about01{background:url("../img/aboutBg.jpg") no-repeat;background-size:cover}
-.sub .aboutContent.about01 .bg{position:absolute;display:block;font-size:0}
-.sub .aboutContent.about01 .bg01{background:url("../img/bgIcon01.png") no-repeat;width:469px;height:1003px;right:0;top:0}
-.sub .aboutContent.about01 .bg02{background:url("../img/bgIcon02.png") no-repeat;width:385px;height:722px;left:0;bottom:-368px}
-.sub .about01 .subTit{height:380px}
+.sub .about01{background:url("../img/aboutBg.jpg") no-repeat;background-size:cover}
+.sub .bg{position:absolute;display:block;font-size:0}
+.sub .about01 .bg01{background:url("../img/bgIcon01.png") no-repeat;width:469px;height:1003px;right:0;top:0}
+.sub .about01 .bg02{background:url("../img/bgIcon02.png") no-repeat;width:385px;height:722px;left:0;bottom:-368px;z-index:5}
+.sub .about01 .subTit1{height:380px}
 
-.sub .subTit{position:relative;box-sizing:content-box;padding:320px 0 0}
-.sub .subTit .leftTit{position:absolute;left:157px}
-.sub .subTit .rightTit{position:absolute;margin-top:8px;right:159px}
-.sub .subTit .rightTit img{display:block;margin-bottom:30px}
+.sub .subTit1{position:relative;box-sizing:content-box;padding:320px 0 0}
+.sub .subTit1 .leftTit{position:absolute;left:157px}
+.sub .subTit1 .rightTit{position:absolute;margin-top:8px;right:159px}
+.sub .subTit1 .rightTit img{display:block;margin-bottom:30px}
+.sub .subTit2{padding:298px 0 146px}
+.sub .subTit2 p{position:relative;text-align:center;margin:0 auto}
+.sub .subTit2 p .dot{position:absolute;right:0}
+.sub .subTit3 p{position:relative}
 .sub .subTxt1{position:relative;padding:272px 0 0 0}
 .sub .subTxt1 .titImg{margin-left:262px}
 .sub .subTxt1 strong,.sub .subTxt1 p{display:block;padding-left:262px;color:#fff}
@@ -154,18 +158,38 @@ video{position:fixed;top:50%;left:50%;min-width:100%;min-height:100%;width:auto;
 .sub .subTxt1 .dot{position:absolute;bottom:0;right:159px}
 .sub .subTxt1 .dot li{line-height:1;margin-top:5px}
 
+
 .sub .organizationChart{position:relative;min-height:1429px;border-bottom:1px solid #888}
 .sub .organizationChart div{position:absolute;display:table;z-index:10;background:rgba(37, 37, 37, 0.95);text-align:center;width:890px;height:303px;border:2px solid #f3b114;border-radius:10px;left:262px;top:613px}
 .sub .organizationChart div p{display:table-cell;vertical-align:middle;font-size:24px;color:#fff;font-weight:300}
 .sub .organizationChart div a{position:absolute;top:20px;right:20px}
 .sub .organizationChart img.organizationChartImg{position:absolute;right:159px;top:246px}
 
-.sub .about01Bottom{position:relative;width:100%;height:auto;padding:0 159px 0 156px}
+.sub .about01Bottom{position:relative;width:100%;height:auto;padding:0 159px 177px 156px}
 .sub .about01Bottom ul:after{clear:both;display:block;content:""}
 .sub .about01Bottom ul li{float:left;width:33.33%;text-align:center;}
-.sub .about01Bottom ul li strong{position:relative;color:#fff;font-size:46px}
-.sub .about01Bottom ul li:nth-child(1) strong:after{}
-.sub .about01Bottom ul li:nth-child(2) strong:after{}
-.sub .about01Bottom ul li:nth-child(3) strong:after{}
+.sub .about01Bottom ul li strong{position:relative;display:block;color:#fff;font-size:46px;padding-top:40px;margin-top:127px}
+.sub .about01Bottom ul li:nth-child(1) strong:after{position:absolute;width:16px;height:16px;background:url("../img/icon01.png") no-repeat;content:"";left:50%;top:0;margin-left:-8px}
+.sub .about01Bottom ul li:nth-child(2) strong:after{position:absolute;width:16px;height:16px;background:url("../img/icon02.png") no-repeat;content:"";left:50%;top:0;margin-left:-8px}
+.sub .about01Bottom ul li:nth-child(3) strong:after{position:absolute;width:16px;height:16px;background:url("../img/icon03.png") no-repeat;content:"";left:50%;top:0;margin-left:-8px}
 .sub .about01Bottom ul li p{color:#fff;font-size:42px;font-weight:500}
 .sub .about01Bottom ul li span{color:#fff;font-size:20px;margin:43px 0 48px}
+
+.sub .about02{position:relative;background:#f3f3f3}
+.sub .about02 .subTit2 p:nth-child(2){width:564px}
+.sub .about02 .subTit2 p:nth-child(2) .dot{right:-24px;bottom:40px}
+.sub .about02 .historyBox{border-top:5px solid #ccc;padding-left:280px;margin-left:262px;padding-bottom:370px}
+.sub .about02 .historyBox ul{border-bottom:5px solid #ccc}
+.sub .about02 .historyBox ul li{border-bottom:2px solid #ccc;padding-top:80px}
+.sub .about02 .historyBox ul li:last-child{border-bottom:none}
+.sub .about02 .historyBox ul li dl{position:relative}
+.sub .about02 .historyBox ul li dl dt{position:absolute;left:-180px;font-size:70px;color:#333;line-height:1}
+.sub .about02 .historyBox ul li dl dd:after{display:block;content:"";clear:both}
+.sub .about02 .historyBox ul li dl dd strong{position:absolute;display:block;font-size:54px;color:#333;width:230px;text-align:center;line-height:70px}
+.sub .about02 .historyBox ul li dl dd p{display:block;font-size:28px;color:#333;font-weight:400;margin-bottom:80px;padding-left:230px}
+.sub .about02 .historyBox ul li dl dd p span{display:block;font-size:18px;color:#888}
+.sub .about02 .bg03{background:url("../img/bgIcon03.png") no-repeat;width:250px;height:450px;right:0;bottom:-316px;z-index:5}
+
+.sub .about03 p{font-size:64px;color:#333;line-height:90px}
+.sub .about03 .imgBox{width:100%;overflow:hidden}
+.sub .about03 .imgBox img{width:100%}
