@@ -1,8 +1,9 @@
 @charset "utf-8";
-html,body,div,p,img,span,a,em,strong,pre,h1,h2,h3,h4,h5,h6,ul,ol,li,dl,dt,dd,table,tbody,thead,tfoot,tr,th,td,form,fieldset,legend,caption,input,textarea,button,select,object,video,iframe,section,article,figure,header,footer,main,aside{word-break:keep-all;box-sizing:border-box;margin:0;padding:0}
-html,body{font-family:'Montserrat','Noto Sans KR','AppleSDGothicNeo-Light','Roboto','Malgun Gothic','dotum','Helvetica Neue',Arial,'sans-serif';font-size:16px;line-height:1.6;color:#222;height:100%}
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500&display=swap');
+html,body,div,p,img,span,a,em,strong,pre,h1,h2,h3,h4,h5,h6,ul,ol,li,dl,dt,dd,table,tbody,thead,tfoot,tr,th,td,form,fieldset,legend,caption,input,textarea,button,select,object,video,iframe,section,article,figure,header,footer,main,aside{word-break:keep-all;box-sizing:border-box;margin:0;padding:0;font-family:'Noto Sans KR','AppleSDGothicNeo-Light','Roboto','Malgun Gothic','dotum','Helvetica Neue',Arial,'sans-serif';font-weight:300}
+html,body{height:100%}
 table{border-spacing:0;border-collapse:collapse}
-input,select,textarea,pre{border:0;font-family:'Montserrat','Noto Sans KR','AppleSDGothicNeo-Light','Roboto','Malgun Gothic','dotum','Helvetica Neue',Arial,'sans-serif'}
+input,select,textarea,pre{border:0;font-family:'Noto Sans KR','AppleSDGothicNeo-Light','Roboto','Malgun Gothic','dotum','Helvetica Neue',Arial,'sans-serif'}
 img,fieldset,button{border:0}
 ul,ol{list-style:none}
 em,address,i,var,dfn{font-style:normal}
@@ -108,19 +109,19 @@ video{position:fixed;top:50%;left:50%;min-width:100%;min-height:100%;width:auto;
 .mainContent .mainBottom ul li div p{font-size:26px;line-height:31px}
 .mainContent .mainBottom ul li div i{position:relative;display:block;width:162px;margin:61px auto 0;left:-20%;opacity:0}
 .mainContent .mainBottom ul li div i:after{position:absolute;content:"";background:url("../img/more.png") no-repeat;width:165px;height:20px;left:0;top:8px}
-.mainContent .mainBottom.active ul li:nth-child(1) span.bg:before{ width:0;transition:width 0.3s}
-.mainContent .mainBottom.active ul li:nth-child(2) span.bg:before{ width:0;transition:width 0.6s}
-.mainContent .mainBottom.active ul li:nth-child(3) span.bg:before{ width:0;transition:width 0.9s}
+.mainContent .mainBottom.active ul li:nth-child(1) span.bg:before{width:0;transition:width 0.3s}
+.mainContent .mainBottom.active ul li:nth-child(2) span.bg:before{width:0;transition:width 0.6s}
+.mainContent .mainBottom.active ul li:nth-child(3) span.bg:before{width:0;transition:width 0.9s}
 
 @keyframes scale{
 	100%{
-	  	-webkit-transform:scale(1.1);
-	  	-moz-transform:scale(1.1);
-	  	-ms-transform:scale(1.1);
-	  	-o-transform:scale(1.1);
-	  	transform:scale(1.1);
-		}
+  	-webkit-transform:scale(1.1);
+  	-moz-transform:scale(1.1);
+  	-ms-transform:scale(1.1);
+  	-o-transform:scale(1.1);
+  	transform:scale(1.1);
 	}
+}
 
 .select{position:absolute;width:auto;right:145px;top:36px}
 .select a{display:block}
@@ -130,12 +131,41 @@ video{position:fixed;top:50%;left:50%;min-width:100%;min-height:100%;width:auto;
 .select ul{display:none;position:absolute;width:100%;overflow-y:auto}
 .select.show ul{display:block}
 
-.sub .subContent{position:relative;height:100%;width:100%}
+.sub .subContent{position:relative;width:100%}
 .sub .header .nav{border-left:0}
 .sub .aboutContent{position:relative;width:100%;height:100%}
 .sub .aboutContent.about01{background:url("../img/aboutBg.jpg") no-repeat;background-size:cover}
 .sub .aboutContent.about01 .bg{position:absolute;display:block;font-size:0}
 .sub .aboutContent.about01 .bg01{background:url("../img/bgIcon01.png") no-repeat;width:469px;height:1003px;right:0;top:0}
 .sub .aboutContent.about01 .bg02{background:url("../img/bgIcon02.png") no-repeat;width:385px;height:722px;left:0;bottom:-368px}
+.sub .about01 .subTit{height:380px}
 
+.sub .subTit{position:relative;box-sizing:content-box;padding:320px 0 0}
+.sub .subTit .leftTit{position:absolute;left:157px}
+.sub .subTit .rightTit{position:absolute;margin-top:8px;right:159px}
+.sub .subTit .rightTit img{display:block;margin-bottom:30px}
+.sub .subTxt1{position:relative;padding:272px 0 0 0}
+.sub .subTxt1 .titImg{margin-left:262px}
+.sub .subTxt1 strong,.sub .subTxt1 p{display:block;padding-left:262px;color:#fff}
+.sub .subTxt1 strong{position:relative;font-size:26px;letter-spacing:-1.5px;font-weight:500;padding-top:29px;margin-top:30px}
+.sub .subTxt1 strong::after{position:absolute;content:"";height:1px;width:960px;background:#888;left:0;top:0}
+.sub .subTxt1 p{font-size:18px;font-weight:300;line-height:26px;margin-top:18px}
+.sub .subTxt1 p span{font-size:20px;font-weight:400}
+.sub .subTxt1 .dot{position:absolute;bottom:0;right:159px}
+.sub .subTxt1 .dot li{line-height:1;margin-top:5px}
 
+.sub .organizationChart{position:relative;min-height:1429px;border-bottom:1px solid #888}
+.sub .organizationChart div{position:absolute;display:table;z-index:10;background:rgba(37, 37, 37, 0.95);text-align:center;width:890px;height:303px;border:2px solid #f3b114;border-radius:10px;left:262px;top:613px}
+.sub .organizationChart div p{display:table-cell;vertical-align:middle;font-size:24px;color:#fff;font-weight:300}
+.sub .organizationChart div a{position:absolute;top:20px;right:20px}
+.sub .organizationChart img.organizationChartImg{position:absolute;right:159px;top:246px}
+
+.sub .about01Bottom{position:relative;width:100%;height:auto;padding:0 159px 0 156px}
+.sub .about01Bottom ul:after{clear:both;display:block;content:""}
+.sub .about01Bottom ul li{float:left;width:33.33%;text-align:center;}
+.sub .about01Bottom ul li strong{position:relative;color:#fff;font-size:46px}
+.sub .about01Bottom ul li:nth-child(1) strong:after{}
+.sub .about01Bottom ul li:nth-child(2) strong:after{}
+.sub .about01Bottom ul li:nth-child(3) strong:after{}
+.sub .about01Bottom ul li p{color:#fff;font-size:42px;font-weight:500}
+.sub .about01Bottom ul li span{color:#fff;font-size:20px;margin:43px 0 48px}
