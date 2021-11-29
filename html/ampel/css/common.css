@@ -105,7 +105,7 @@ body.action{height:100%}
 .header .language a.eng{background:url("../img/eng.png") no-repeat left center}
 
 .footer{background:#333;height:150px!important}
-.footer div.footerBox{max-width:1800px;width:100%;padding:60px 100px 0;margin:0 auto}
+.footer div.footerBox{max-width:1600px;width:100%;padding:60px 100px 0;margin:0 auto}
 .footer div.footerBox:after{clear:both;display:block;content:""}
 .footer a{float:left}
 .footer div.footerBox div{float:left;margin:-6px 0 0 84px}
@@ -402,7 +402,7 @@ video{position:fixed;top:50%;left:50%;min-width:100%;min-height:100%;width:auto;
 .sub .about01Bottom ul li:nth-child(2) strong:after{position:absolute;width:16px;height:16px;background:url("../img/icon02.png") no-repeat;content:"";left:50%;top:0;margin-left:-8px}
 .sub .about01Bottom ul li:nth-child(3) strong:after{position:absolute;width:16px;height:16px;background:url("../img/icon03.png") no-repeat;content:"";left:50%;top:0;margin-left:-8px}
 .sub .about01Bottom ul li p{color:#fff;font-size:80px;font-family:"Galano Grotesque Medium"}
-.sub .about01Bottom ul li span{color:#fff;font-size:18px;margin:43px 0 0}
+.sub .about01Bottom ul li span{display:block;color:#fff;font-size:18px;margin:43px 0 0}
 
 .sub .about02{position:relative;background:#f3f3f3}
 .sub .about02 .subTit2 p:nth-child(2){width:564px}
@@ -484,7 +484,7 @@ video{position:fixed;top:50%;left:50%;min-width:100%;min-height:100%;width:auto;
 .sub .about05 .LocationTit img{display:block;margin:0 auto}
 .sub .about05 .LocationTit p{position:relative;width:681px;margin:5px auto 0}
 .sub .about05 .LocationTit p .dot{position:absolute;right:-24px;bottom:8px}
-.sub .about05 dl{width:100%;max-width:1800px;margin:0 auto;padding:105px 100px 135px}
+.sub .about05 dl{width:100%;max-width:1600px;margin:0 auto;padding:105px 100px 135px}
 .sub .about05 dl:after{clear:both;display:block;content:""}
 .sub .about05 dl dt{clear:both;font-size:34px;color:#333;width:242px}
 .sub .about05 dl dd{font-size:24px;color:#333;font-weight:300}
