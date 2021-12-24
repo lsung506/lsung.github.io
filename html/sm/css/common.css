@@ -89,7 +89,8 @@ header nav .btnClose{display:block;font-size:0;background:url("../images/btn-clo
 .mainContent div.sns{position:absolute;bottom:92px;text-align:center;width:100%}
 .mainContent div.sns ul li{display:inline-block}
 .mainContent div.sns ul li a{display:block;font-size:0;width:46px;height:46px;margin:0 16px}
-.mainContent div.sns ul li a.instaram{background:url("../images/btn-instaram.png") no-repeat}
+.mainContent div.sns ul li a.instaram{background: url(../images/btn-instaram@2x.png) no-repeat;
+  background-size: 46px;}
 .mainContent div.sns ul li a.twitter{background:url("../images/btn-twitter.png") no-repeat}
 .mainContent div.sns ul li a.youtube{background:url("../images/btn-youtube.png") no-repeat}
 .mainContent div.sns ul li a.facebook{background:url("../images/btn-facebook.png") no-repeat}
