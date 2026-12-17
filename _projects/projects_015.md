@@ -16,9 +16,6 @@ description: SMTOWN
     <li>- CSS3 활용 로딩바 구현</li>
 </ul>
 
+> 당시 챗봇 주소는 현재 열리지 않습니다. 앱 WebView 화면을 퍼블리싱하고 Vue 컴포넌트 단위로 화면을 연동했으며, 터치 슬라이드 메뉴와 CSS3 로딩바를 구현했습니다.
+
 ![preview](https://lsung506.github.io/lsung.github.io/img/naevis.png)
-
-
-<p class="text-center">
-{% include elements/button.html link="https://navis-chatbot-ultc.du.r.appspot.com/chat/" text="Learn More" %}
-</p>
