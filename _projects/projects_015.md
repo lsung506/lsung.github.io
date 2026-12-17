@@ -7,7 +7,7 @@ description: SMTOWN
 
 # 에스파 챗봇
 
-제작 기간 : 2021.05.03 ~ 2021.05.07<br/>
+작업 기간 약 3일
 <ul class="postUl">
     <li>- 기여도(100%)</li>
     <li>- HTML / CSS / JavaScript / Jquery</li>
