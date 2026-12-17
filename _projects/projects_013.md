@@ -7,7 +7,7 @@ description: TeamUp 관리자 페이지
 
 # TeamUp 관리자 페이지
 
-제작 기간 : 2017.03.01 ~ 2017.06.30
+전체 프로젝트 기간 약 6개월
 <ul class="postUl">
     <li>- 기여도(100%)</li>
     <li>- HTML / CSS / JavaScript / Jquery</li>
