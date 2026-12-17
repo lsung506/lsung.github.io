@@ -4,9 +4,7 @@
   description: HTML,CSS,CSS3,Jquery,javascript 활용 
 
 - title: 에스파 챗봇(반응형)
-  from: 2021.03.02
-  to: 2021.03.05
-  description: HTML,CSS,CSS3,Jquery,javascript 활용 / 에스파 챗봇 폼 제작
+  description: 약 3일 작업 · 앱 WebView 화면 퍼블리싱 및 Vue 컴포넌트 단위 화면 연동
 
 - title: SM엔터테인먼트 마케팅앱 CMS 제작
   from: 2020.12.01
@@ -59,9 +57,7 @@
   description: HTML,CSS,CSS3,Jquery,javascript 활용 / 전반적인 사이트 구축 / 스크롤 TOP 기능 / 텍스트 모션 제작
 
 - title: TeamUP 오피셜사이트(반응형)/관리자 페이지/클라우드 페이지/웹피드 페이지
-  from: 2016.03.01
-  to: 2016.06.30
-  description: HTML,CSS,CSS3,Jquery,javascript 활용 / 전반적인 사이트 구축 / 구글 차트 활용 / 드롭다운 기능 제작 / SVG 활용
+  description: 전체 프로젝트 약 6개월 · HTML,CSS,CSS3,Jquery,javascript 활용 / 전반적인 사이트 구축 / 구글 차트 활용 / 드롭다운 기능 제작 / SVG 활용
 
 - title: 알약 오피셜사이트
   from: 2015.12.01
