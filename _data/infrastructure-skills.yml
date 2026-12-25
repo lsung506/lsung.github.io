@@ -1,0 +1,15 @@
+- name: Rocky Linux / SSH
+  percentage: 70
+  color: info
+
+- name: VMware Workstation
+  percentage: 70
+  color: success
+
+- name: Apache / MySQL
+  percentage: 65
+  color: warning
+
+- name: TCP/IP / Packet Tracer
+  percentage: 65
+  color: dark

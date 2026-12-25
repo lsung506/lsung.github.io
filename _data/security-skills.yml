@@ -1,0 +1,15 @@
+- name: Sophos UTM (Firewall)
+  percentage: 70
+  color: danger
+
+- name: Snort IDS
+  percentage: 65
+  color: info
+
+- name: Wazuh (SIEM)
+  percentage: 65
+  color: success
+
+- name: 로그 분석 / 장애 대응
+  percentage: 70
+  color: dark

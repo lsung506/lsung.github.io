@@ -1,3 +1,33 @@
+- title: SecureNet 홈랩 (네트워크 분리·방화벽·IDS)
+  from: 2026.11
+  to: 2026.11
+  description: VMware / Rocky Linux / Sophos UTM / Apache / MySQL / Snort 활용 · DMZ·DB·관리망 분리, Bastion 접속 통제, 접근 정책 허용·차단 검증 (교육 및 개인 실습)
+
+- title: Wazuh SOC 개인 실습
+  from: 2026.11
+  to: 2026.11
+  description: Wazuh Manager·Indexer·Dashboard / Linux·Windows Agent 활용 · SSH 인증 실패, 파일 변경(FIM), Windows 로그인 실패(4625) 이벤트 수집·대조 (교육 및 개인 실습)
+
+- title: KH정보교육원 IT 인프라·정보보안 900시간 수료
+  from: 2026.06.18
+  to: 2026.12.03
+  description: 서버 구축, 네트워크 분리, 접근제어, 장애 분석, 보안 모니터링 실습 및 기술문서 작성
+
+- title: 메가스터디교육 공식 사이트 리뉴얼
+  from: 2026.02
+  to: 2026.05
+  description: HTML,CSS,JavaScript 활용 / 반응형 리뉴얼 및 이벤트 페이지 퍼블리싱·운영
+
+- title: 리앙에이지 (홈앤쇼핑 파견)
+  from: 2024.12
+  to: 2025.03
+  description: HTML,CSS,JavaScript 활용 / 이벤트·공식 사이트 수정 및 운영
+
+- title: 피봇브릿지 기업 공식 사이트 구축
+  from: 2024.09
+  to: 2024.11
+  description: HTML,CSS,JavaScript 활용 / 기업 공식 사이트 신규 구축
+
 - title: 마이다스 아이티 과제
   from: 2021.06.20
   to: 2021.06.24
